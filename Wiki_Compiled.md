@@ -1,6 +1,6 @@
 ---
 generated_by: claude-vault-optimizer
-date: 2026-08-18
+date: 2026-12-18
 tags: [knowledge, compiled, notebooklm, wiki]
 summary: "Optimized compilation of Wiki notes for NotebookLM ingestion."
 ---
@@ -8,7 +8,7 @@ summary: "Optimized compilation of Wiki notes for NotebookLM ingestion."
 # Abdelhak EL MANSOUR — Compiled Wiki
 
 > **Theme Summary**: Wiki index, concepts, entities, and literature references.
-> **Total Files Compiled**: 500 | **Total Word Count**: ~94869 words
+> **Total Files Compiled**: 502 | **Total Word Count**: ~95577 words
 
 ## 📂 Table of Contents
 
@@ -19,8 +19,19 @@ summary: "Optimized compilation of Wiki notes for NotebookLM ingestion."
 - [04_Knowledge Base/wiki/Literature MOC - M-R.md](#-file-04_knowledge-base-wiki-literature-moc---m-r-md) (~345 words)
 - [04_Knowledge Base/wiki/Literature MOC - R-Z.md](#-file-04_knowledge-base-wiki-literature-moc---r-z-md) (~355 words)
 - [04_Knowledge Base/wiki/Literature MOC.md](#-file-04_knowledge-base-wiki-literature-moc-md) (~120 words)
-- [04_Knowledge Base/wiki/hot.md](#-file-04_knowledge-base-wiki-hot-md) (~729 words)
+- [04_Knowledge Base/wiki/hot.md](#-file-04_knowledge-base-wiki-hot-md) (~1325 words)
 - [04_Knowledge Base/wiki/index.md](#-file-04_knowledge-base-wiki-index-md) (~680 words)
+- [04_Knowledge Base/wiki/entities/ECOSTRESS Spectral Library.md](#-file-04_knowledge-base-wiki-entities-ecostress-spectral-library-md) (~390 words)
+- [04_Knowledge Base/wiki/entities/EnMAP Satellite.md](#-file-04_knowledge-base-wiki-entities-enmap-satellite-md) (~532 words)
+- [04_Knowledge Base/wiki/entities/Gantour Basin.md](#-file-04_knowledge-base-wiki-entities-gantour-basin-md) (~448 words)
+- [04_Knowledge Base/wiki/entities/Handheld XRF.md](#-file-04_knowledge-base-wiki-entities-handheld-xrf-md) (~508 words)
+- [04_Knowledge Base/wiki/entities/Jbel N'Zourk Copper Deposit.md](#-file-04_knowledge-base-wiki-entities-jbel-n'zourk-copper-deposit-md) (~236 words)
+- [04_Knowledge Base/wiki/entities/OCP Group and Benguerir Mine.md](#-file-04_knowledge-base-wiki-entities-ocp-group-and-benguerir-mine-md) (~278 words)
+- [04_Knowledge Base/wiki/entities/PRISMA Satellite.md](#-file-04_knowledge-base-wiki-entities-prisma-satellite-md) (~382 words)
+- [04_Knowledge Base/wiki/entities/South Benguerir Phosphate Deposit.md](#-file-04_knowledge-base-wiki-entities-south-benguerir-phosphate-deposit-md) (~391 words)
+- [04_Knowledge Base/wiki/entities/Tiouit Gold Deposit.md](#-file-04_knowledge-base-wiki-entities-tiouit-gold-deposit-md) (~302 words)
+- [04_Knowledge Base/wiki/entities/Touroug Baryte Deposit.md](#-file-04_knowledge-base-wiki-entities-touroug-baryte-deposit-md) (~211 words)
+- [04_Knowledge Base/wiki/entities/X'Pert HighScore Plus.md](#-file-04_knowledge-base-wiki-entities-x'pert-highscore-plus-md) (~368 words)
 - [04_Knowledge Base/wiki/sources/Abdelhak2022Progressive.md](#-file-04_knowledge-base-wiki-sources-abdelhak2022progressive-md) (~634 words)
 - [04_Knowledge Base/wiki/sources/Aghababaei2022Introducing.md](#-file-04_knowledge-base-wiki-sources-aghababaei2022introducing-md) (~444 words)
 - [04_Knowledge Base/wiki/sources/BoardmanJWKruse.md](#-file-04_knowledge-base-wiki-sources-boardmanjwkruse-md) (~50 words)
@@ -360,34 +371,6 @@ summary: "Optimized compilation of Wiki notes for NotebookLM ingestion."
 - [04_Knowledge Base/wiki/sources/zineNativePlantDiversity2023a.md](#-file-04_knowledge-base-wiki-sources-zinenativeplantdiversity2023a-md) (~73 words)
 - [04_Knowledge Base/wiki/sources/zineNativePlantDiversity2023b.md](#-file-04_knowledge-base-wiki-sources-zinenativeplantdiversity2023b-md) (~72 words)
 - [04_Knowledge Base/wiki/sources/zouhriCretaceousTertiaryPlateaus2008.md](#-file-04_knowledge-base-wiki-sources-zouhricretaceoustertiaryplateaus2008-md) (~59 words)
-- [04_Knowledge Base/wiki/entities/ECOSTRESS Spectral Library.md](#-file-04_knowledge-base-wiki-entities-ecostress-spectral-library-md) (~390 words)
-- [04_Knowledge Base/wiki/entities/EnMAP Satellite.md](#-file-04_knowledge-base-wiki-entities-enmap-satellite-md) (~532 words)
-- [04_Knowledge Base/wiki/entities/Gantour Basin.md](#-file-04_knowledge-base-wiki-entities-gantour-basin-md) (~448 words)
-- [04_Knowledge Base/wiki/entities/Handheld XRF.md](#-file-04_knowledge-base-wiki-entities-handheld-xrf-md) (~508 words)
-- [04_Knowledge Base/wiki/entities/Jbel N'Zourk Copper Deposit.md](#-file-04_knowledge-base-wiki-entities-jbel-n'zourk-copper-deposit-md) (~236 words)
-- [04_Knowledge Base/wiki/entities/OCP Group and Benguerir Mine.md](#-file-04_knowledge-base-wiki-entities-ocp-group-and-benguerir-mine-md) (~278 words)
-- [04_Knowledge Base/wiki/entities/PRISMA Satellite.md](#-file-04_knowledge-base-wiki-entities-prisma-satellite-md) (~382 words)
-- [04_Knowledge Base/wiki/entities/South Benguerir Phosphate Deposit.md](#-file-04_knowledge-base-wiki-entities-south-benguerir-phosphate-deposit-md) (~391 words)
-- [04_Knowledge Base/wiki/entities/Tiouit Gold Deposit.md](#-file-04_knowledge-base-wiki-entities-tiouit-gold-deposit-md) (~302 words)
-- [04_Knowledge Base/wiki/entities/Touroug Baryte Deposit.md](#-file-04_knowledge-base-wiki-entities-touroug-baryte-deposit-md) (~211 words)
-- [04_Knowledge Base/wiki/entities/X'Pert HighScore Plus.md](#-file-04_knowledge-base-wiki-entities-x'pert-highscore-plus-md) (~368 words)
-- [04_Knowledge Base/wiki/MOCs/Automated Mineralogy MOC.md](#-file-04_knowledge-base-wiki-mocs-automated-mineralogy-moc-md) (~310 words)
-- [04_Knowledge Base/wiki/MOCs/Biodiversity MOC.md](#-file-04_knowledge-base-wiki-mocs-biodiversity-moc-md) (~28 words)
-- [04_Knowledge Base/wiki/MOCs/Botany MOC.md](#-file-04_knowledge-base-wiki-mocs-botany-moc-md) (~28 words)
-- [04_Knowledge Base/wiki/MOCs/Code-Pattern MOC.md](#-file-04_knowledge-base-wiki-mocs-code-pattern-moc-md) (~71 words)
-- [04_Knowledge Base/wiki/MOCs/Data-Asset MOC.md](#-file-04_knowledge-base-wiki-mocs-data-asset-moc-md) (~108 words)
-- [04_Knowledge Base/wiki/MOCs/Geology MOC.md](#-file-04_knowledge-base-wiki-mocs-geology-moc-md) (~30 words)
-- [04_Knowledge Base/wiki/MOCs/Gis MOC.md](#-file-04_knowledge-base-wiki-mocs-gis-moc-md) (~33 words)
-- [04_Knowledge Base/wiki/MOCs/Hyperspectral MOC.md](#-file-04_knowledge-base-wiki-mocs-hyperspectral-moc-md) (~30 words)
-- [04_Knowledge Base/wiki/MOCs/Hyperspectral Remote Sensing MOC.md](#-file-04_knowledge-base-wiki-mocs-hyperspectral-remote-sensing-moc-md) (~573 words)
-- [04_Knowledge Base/wiki/MOCs/Machine-Learning MOC.md](#-file-04_knowledge-base-wiki-mocs-machine-learning-moc-md) (~44 words)
-- [04_Knowledge Base/wiki/MOCs/Mineralogy MOC.md](#-file-04_knowledge-base-wiki-mocs-mineralogy-moc-md) (~158 words)
-- [04_Knowledge Base/wiki/MOCs/Pre-PhD Geological Studies MOC.md](#-file-04_knowledge-base-wiki-mocs-pre-phd-geological-studies-moc-md) (~111 words)
-- [04_Knowledge Base/wiki/MOCs/Reclamation MOC.md](#-file-04_knowledge-base-wiki-mocs-reclamation-moc-md) (~144 words)
-- [04_Knowledge Base/wiki/MOCs/Remote-Sensing MOC.md](#-file-04_knowledge-base-wiki-mocs-remote-sensing-moc-md) (~43 words)
-- [04_Knowledge Base/wiki/MOCs/Visualization MOC.md](#-file-04_knowledge-base-wiki-mocs-visualization-moc-md) (~31 words)
-- [04_Knowledge Base/wiki/MOCs/Waste-Rock MOC.md](#-file-04_knowledge-base-wiki-mocs-waste-rock-moc-md) (~48 words)
-- [04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC.md](#-file-04_knowledge-base-wiki-mocs-wiki-concept-moc-md) (~743 words)
 - [04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy Workflow.md](#-file-04_knowledge-base-wiki-concepts-amics-automated-mineralogy-workflow-md) (~499 words)
 - [04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy in Phosphate Reclamation.md](#-file-04_knowledge-base-wiki-concepts-amics-automated-mineralogy-in-phosphate-reclamation-md) (~413 words)
 - [04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy.md](#-file-04_knowledge-base-wiki-concepts-amics-automated-mineralogy-md) (~516 words)
@@ -512,6 +495,25 @@ summary: "Optimized compilation of Wiki notes for NotebookLM ingestion."
 - [04_Knowledge Base/wiki/concepts/phosphate-sorption-index-soils.md](#-file-04_knowledge-base-wiki-concepts-phosphate-sorption-index-soils-md) (~276 words)
 - [04_Knowledge Base/wiki/concepts/store-and-release-covers-phosphate-limestone.md](#-file-04_knowledge-base-wiki-concepts-store-and-release-covers-phosphate-limestone-md) (~329 words)
 - [04_Knowledge Base/wiki/concepts/wonarah-phosphate-project-mine-closure.md](#-file-04_knowledge-base-wiki-concepts-wonarah-phosphate-project-mine-closure-md) (~332 words)
+- [04_Knowledge Base/wiki/MOCs/Automated Mineralogy MOC.md](#-file-04_knowledge-base-wiki-mocs-automated-mineralogy-moc-md) (~310 words)
+- [04_Knowledge Base/wiki/MOCs/Biodiversity MOC.md](#-file-04_knowledge-base-wiki-mocs-biodiversity-moc-md) (~28 words)
+- [04_Knowledge Base/wiki/MOCs/Botany MOC.md](#-file-04_knowledge-base-wiki-mocs-botany-moc-md) (~28 words)
+- [04_Knowledge Base/wiki/MOCs/Code-Pattern MOC.md](#-file-04_knowledge-base-wiki-mocs-code-pattern-moc-md) (~71 words)
+- [04_Knowledge Base/wiki/MOCs/Data-Asset MOC.md](#-file-04_knowledge-base-wiki-mocs-data-asset-moc-md) (~108 words)
+- [04_Knowledge Base/wiki/MOCs/Geology MOC.md](#-file-04_knowledge-base-wiki-mocs-geology-moc-md) (~30 words)
+- [04_Knowledge Base/wiki/MOCs/Gis MOC.md](#-file-04_knowledge-base-wiki-mocs-gis-moc-md) (~33 words)
+- [04_Knowledge Base/wiki/MOCs/Hyperspectral MOC.md](#-file-04_knowledge-base-wiki-mocs-hyperspectral-moc-md) (~43 words)
+- [04_Knowledge Base/wiki/MOCs/Hyperspectral Remote Sensing MOC.md](#-file-04_knowledge-base-wiki-mocs-hyperspectral-remote-sensing-moc-md) (~573 words)
+- [04_Knowledge Base/wiki/MOCs/Machine-Learning MOC.md](#-file-04_knowledge-base-wiki-mocs-machine-learning-moc-md) (~44 words)
+- [04_Knowledge Base/wiki/MOCs/Mineralogy MOC.md](#-file-04_knowledge-base-wiki-mocs-mineralogy-moc-md) (~180 words)
+- [04_Knowledge Base/wiki/MOCs/Paleoclimate MOC.md](#-file-04_knowledge-base-wiki-mocs-paleoclimate-moc-md) (~32 words)
+- [04_Knowledge Base/wiki/MOCs/Pre-PhD Geological Studies MOC.md](#-file-04_knowledge-base-wiki-mocs-pre-phd-geological-studies-moc-md) (~111 words)
+- [04_Knowledge Base/wiki/MOCs/Reclamation MOC.md](#-file-04_knowledge-base-wiki-mocs-reclamation-moc-md) (~144 words)
+- [04_Knowledge Base/wiki/MOCs/Remote-Sensing MOC.md](#-file-04_knowledge-base-wiki-mocs-remote-sensing-moc-md) (~43 words)
+- [04_Knowledge Base/wiki/MOCs/Sedimentology MOC.md](#-file-04_knowledge-base-wiki-mocs-sedimentology-moc-md) (~32 words)
+- [04_Knowledge Base/wiki/MOCs/Visualization MOC.md](#-file-04_knowledge-base-wiki-mocs-visualization-moc-md) (~31 words)
+- [04_Knowledge Base/wiki/MOCs/Waste-Rock MOC.md](#-file-04_knowledge-base-wiki-mocs-waste-rock-moc-md) (~61 words)
+- [04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC.md](#-file-04_knowledge-base-wiki-mocs-wiki-concept-moc-md) (~743 words)
 
 
 
@@ -1117,8 +1119,8 @@ created: '2026-06-08'
 
 ---
 
-## WHO: Abdelhak EL MANSOUR
-PhD candidate, UM6P, Benguerir, Morocco. Amazigh/Moroccan, from **Errachidia**. Tamazight native.
+## WHO: Dr. Abdelhak EL MANSOUR
+PhD, UM6P, Benguerir, Morocco — **defended successfully 2026-07-28**. Amazigh/Moroccan, from **Errachidia**. Tamazight native.
 @AbdelhakElm (X/Twitter, ~220 followers — consumer not broadcaster).
 Instagram: **phddiarymemes** — 70K+ PhD meme page — NOT a research account.
 Supervisor: Pr. Ahmed LAAMRANI. Department: GSMI.
@@ -1126,8 +1128,8 @@ Emails: `elmansour01abdelhak@gmail.com` (job applications — NEVER insitazoult@
 
 ---
 
-## DEFENSE STATUS — POSTPONED (as of 2026-07-16)
-Defense was originally scheduled **June 30, 2026** — **it has been postponed, no new date set yet**. Do not use "mid-July 2026" or any defense-imminent framing in outreach/drafts until a new date is confirmed. Abdelhak remains "PhD candidate" (not yet defended) — job/outreach drafts should reflect this, not pre-defense urgency.
+## DEFENSE STATUS — DEFENDED (2026-07-28)
+Abdelhak **successfully defended his thesis on July 28, 2026** and is now **Dr. Abdelhak EL MANSOUR**. Originally scheduled June 30, 2026, then postponed, now completed. Use "Dr." / "PhD" going forward in outreach, drafts, and bios — NOT "PhD candidate." Job/postdoc outreach can now reference the completed PhD directly (no more "defending soon" framing needed).
 *"Multi-Scale Hyperspectral Remote Sensing for Mineralogical Characterization and Reclamation Monitoring of Phosphate Mine Waste Rocks at Benguerir Mine, Morocco"* — 155 pages. PRISMA + EnMAP. Extra Trees/RF/VCA-FCLS. XRD + XRF validation.
 
 **Source of truth = thesis manuscript ONLY:**
@@ -1137,11 +1139,11 @@ Defense was originally scheduled **June 30, 2026** — **it has been postponed, 
 
 ---
 
-## Active Priorities (post-defense phase)
-1. **Job search** — 23 cold PI emails sent (June 22–24 + July 6), zero replies as of July 8 — normal cold-outreach timing, not a shallow-search problem. Real levers: **OCP via Laamrani** (email still NOT sent per tracker — tracker now flags that this draft must NOT use "defending June 30"/"mid-July 2026" phrasing, given the postponement) + patience. VITO EO Services applied May 25. Pixxel permanently ruled out — never resurface. → [[02_Academic & Work/work/active/Postdoc Outreach Dashboard]] | [[02_Academic & Work/work/active/Job Board — Live Tracker]]
-2. **Ch.3 paper** — submission planned post-defense (VCA-FCLS + RPI).
-3. **Income now** — money pressure is current, not post-defense: OCP consulting, phddiarymemes sponsorships, domain sales (86 domains, ~$1.5M BIN).
-4. **Outreach rules:** never contact the same person twice (check Dashboard first); no thesis stats/publication counts in cold emails; "mid-July 2026" defense phrasing externally.
+## Active Priorities (post-PhD phase)
+1. **Job search** — now as a completed PhD, not a candidate. Update outreach templates/bios/CV to drop "PhD candidate"/"defending" framing in favor of "PhD" / "Dr." Real levers: **OCP via Laamrani**, ESPC6 conference networking (Nov 24–26 2026). → [[02_Academic & Work/work/active/Postdoc Outreach Dashboard]] | [[02_Academic & Work/work/active/Job Board — Live Tracker]]
+2. **Ch.3 paper** — submission now unblocked (VCA-FCLS + RPI).
+3. **Income now** — OCP consulting, phddiarymemes sponsorships, domain sales (86 domains, ~$1.5M BIN).
+4. **Outreach rules:** never contact the same person twice (check Dashboard first); no thesis stats/publication counts in cold emails.
 
 ---
 
@@ -1159,6 +1161,33 @@ Defense was originally scheduled **June 30, 2026** — **it has been postponed, 
 - **CRITICAL — never write:** "Remote Sensing MDPI" — first-author journals = Sensors MDPI + Minerals MDPI only.
 
 ---
+
+## Updates 2026-10-17
+**Caught up a ~2-month uncommitted backlog (Aug 20 – Oct 17), committed as one batch (108 files).** Job search niche remains exhausted — 3 more RSS scans (8/20, 8/31, 9/5) all found zero new relevant postings, consistent with every re-search since July. Two open items surfaced from the backlog:
+- **Barrick Exploration Remote Sensing Lead** (9/10 fit) has a cover letter ready since July but was never actually submitted (portal-only) — still pending action.
+- **UM6P ARC_AIR Postdoc (EO/AI, deadline 2026-10-31)** was scored 80/100/APPLY by job-scout on 8/31 — **skipped per standing no-UM6P-applications rule**, marked in both the Job Scout Report and Job Board tracker. Job-scout should exclude UM6P postings going forward regardless of score.
+
+**Outreach activity (Aug–Sep):** Terraprisma interview (from an 8/20 send) triggered a drill-target-AI peers round + a broader satellite/EO companies round; then a large academic wave (~20 PIs/institutions across Saudi Arabia, Qatar, UAE, Oman, US, Australia, Germany, Belgium, UK) plus professional-society memberships (SEG, IEEE GRSS, IAMG, AGU, ISPRS, RSPSoc, EARSeL, AET). ~65 new cover letters total. Two emails went to unverified addresses (Dr. Jo Miles, Dr. Matilda Thomas) — watch for bounces.
+
+**Domaining:** portfolio grew by 16 domains (headlined by `qwythos.com`, $37,174 BIN), 45 trimmed buyer-outreach drafts sent, standardized on Spaceship for transfer (not Dan.com/Escrow.com).
+
+**Vault health:** 978 nodes (up from 904 in August). Job Board and Postdoc Outreach Dashboard are now the two most-linked notes, ahead of PRISMA Satellite. Fixed one pre-commit schema violation (missing `tags` on a cover letter) before commit.
+
+**Still unresolved, carried over again:** GitHub PAT (`ghp_7h5...`) hardcoded in `.git/config` and two scripts (`configure_telegram_bot.py`, `compile_vault_for_notebooklm.py`) — flagged since 08-20, not yet rotated. Cloud routine setup (Daily Job Scan / Weekly Vault Review) still blocked on `Appiie` org admin rights.
+
+## Updates 2026-08-20
+**Job outreach sprint: 14 AI-mining/geoscience applications sent across two days (2026-08-18/19/20).** Ingested 5 xlsx company lists shared from a tweet (dropped in `.raw/`) — mostly generic software-engineer hiring lists, weak fit, only IntelliSense.io and Sinergise were real matches from that batch. Then ran 5 rounds of targeted AI-mining company research: MINML, Scient Analytics, Mira Geoscience, Aethermine, FlyPix AI, NextAV, TerraEye, Deep Optica, VRIFY, Metaspectral, Terraprisma, Sambus Geospatial — all sent with `CV_ELMANSOUR_2026.pdf` attached, all logged in [[02_Academic & Work/work/active/Job Board — Live Tracker]]. ~10 more companies (UP42, Synspective, PETRA Data Science, OreFox, Headwall, Mineural, Atana Elements, Terra AI, Veracio, Madini.ai) have no confirmed direct email — text saved to [[02_Academic & Work/work/applications/Portal Applications — No Direct Email 2026-08-19]] for manual portal/LinkedIn submission instead of useless blank-recipient Gmail drafts.
+
+**create_gmail_drafts.py extended:** added CV-attachment support (didn't exist before) and 24 new company entries (C21–C44). Gmail App Password now stored in vault-root `.env` (gitignored) for faster non-interactive runs.
+
+**Security note carried over, still unresolved:** `.git/config` has a GitHub PAT (`ghp_7h5Wk9...`) embedded in plaintext in the remote URL, same token also baked into 3 old (disabled) cloud routines from 2026-05-25. Abdelhak said he'd rotate it himself — not yet confirmed done. Also: cloud routine (Daily Job Scan / Weekly Vault Review) setup was started but blocked — the `Appiie` GitHub org needs an owner to install the Claude GitHub App; Abdelhak doesn't have org admin rights. Parked, not completed.
+
+**OCP Group via Laamrani clarified:** this is NOT an email-outreach item — Abdelhak handles it directly/in-person through his supervisor. Job Board row updated so it stops surfacing as "unsent."
+
+**Local automation added:** `VaultDailyCommit` Windows Task Scheduler job registered (runs `daily-commit.ps1` at 23:00 daily) — this one succeeded, unlike the cloud routines.
+
+## Updates 2026-08-01
+**Thesis defended.** Abdelhak successfully defended his PhD thesis on **2026-07-28** and is now Dr. Abdelhak EL MANSOUR. All defense-postponed/candidate framing across the vault is now stale — CVs, cover letter templates, bios, and outreach drafts should be updated from "PhD candidate" to "PhD" / "Dr." going forward. Ch.3 paper submission is now unblocked.
 
 ## Updates 2026-07-16
 **Defense postponed.** Confirmed by Abdelhak: the June 30, 2026 thesis defense is postponed, no new date set. `Home.md` countdown widget, `North Star.md` "22 days" framing, and `work/Index.md` urgent slide-prep row were all stale pre-defense artifacts — updated to remove hard countdown/urgency language. Outreach drafts should NOT use "mid-July 2026" defense-imminent phrasing until a new date exists. Audited all 22 already-sent postdoc/industry outreach emails (June 22–July 12) — all hardcode "defending June 30, 2026," but they're historical sent records, not editable/actionable. The one still-unsent, still-relevant draft is **OCP Group via Laamrani** (Job Board — Live Tracker row) — added an explicit warning there against using stale defense-date framing when that email is finally drafted.
@@ -1292,6 +1321,694 @@ created: '2026-05-24'
 ## Meta
 - [[04_Knowledge Base/wiki/hot]] — session context (Claude reads first)
 - [[01_System/graphify-out/GRAPH_REPORT|Graph Report]] — Network analysis of the vault structure
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/ECOSTRESS Spectral Library.md
+
+---
+tags:
+created: '2026-06-12'
+summary: "Overview of the ECOSTRESS Spectral Library (formerly ASTER), a comprehensive reference database used for mineral and vegetation spectroscopy."
+---
+
+
+# ECOSTRESS Spectral Library
+
+The **ECOSTRESS Spectral Library** is a comprehensive public repository of laboratory-measured reflectance spectra covering a wide spectral range from the Visible to Shortwave Infrared (VSWIR) to the Thermal Infrared (TIR) ($0.35\ \mu\text{m}$ to $15.4\ \mu\text{m}$). It is maintained jointly by NASA's Jet Propulsion Laboratory (JPL) and the USGS.
+
+## Origin and Evolution
+* **ASTER Library roots**: The database evolved from the **ASTER (Advanced Spaceborne Thermal Emission and Reflection Radiometer) Spectral Library Version 2.0**.
+* **ECOSTRESS expansion**: In support of the ECOSTRESS (ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station) mission launched in June 2018, the library was expanded to include extensive leaf-level and canopy spectra of green vegetation and non-photosynthetic vegetation (NPV). 
+* **Renaming**: With the addition of these biological spectra, the repository was renamed the **ECOSTRESS Spectral Library Version 1.0**.
+
+## Core Content Classes
+The library contains over 3,000 spectra classified into key material types:
+1. **Minerals**: Pure mineral specimens (carbonate, silicate, phosphate, sulfate, etc.) measured under controlled laboratory settings.
+2. **Rocks**: Igneous, metamorphic, and sedimentary rocks.
+3. **Soils**: Various soil types with different moisture and organic contents.
+4. **Vegetation**: Leaf-level spectra (VIS/SWIR and TIR) and non-photosynthetic vegetation (NPV).
+5. **Water, Ice, and Snow**: Reflectance/emittance baselines.
+6. **Man-made Materials**: Concrete, asphalt, paint, and other urban surfaces.
+
+## Significance in the Thesis
+In the context of the thesis (specifically Chapter 1/[[04_Knowledge Base/wiki/concepts/Spectral Library Matching|Spectral Library Matching]]), the ECOSTRESS library serves as the master database of reference profiles used to validate and identify mineral groups in physical field samples.
+
+> [!NOTE]
+> * **Thesis Numbers Verification**: The total number of loaded ECOSTRESS spectra for the Chapter 1 pipeline (**1,609 spectra**) has been verified against the thesis numbers database in [[02_Academic & Work/thesis/defense-prep/Defense Strategy|Defense Strategy (Ch.1 ECOSTRESS spectra total loaded)]].
+> * The physical copy of the library on the physical `D:` drive is registered at [[04_Archives/D-Drive/D-Drive — ecospeclib|D-Drive — ecospeclib]] (`D:\ecospeclib-1727712223018`, containing 3,105 files).
+
+---
+
+## Related Notes
+* [[04_Knowledge Base/wiki/concepts/Spectral Library Matching|Spectral Library Matching]]
+* [[04_Knowledge Base/wiki/concepts/Spectral Analysis|Spectral Analysis]]
+* [[04_Knowledge Base/wiki/concepts/ECOSTRESS Library File Structure and Naming|ECOSTRESS Library File Structure and Naming]]
+* [[04_Knowledge Base/wiki/concepts/ECOSTRESS Application in Thesis Chapter 1|ECOSTRESS Application in Thesis Chapter 1]]
+* [[04_Archives/D-Drive/D-Drive — ecospeclib|D-Drive — ecospeclib Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/EnMAP Satellite.md
+
+---
+tags:
+created: '2026-05-24'
+---
+
+
+# EnMAP Satellite
+
+## Overview
+EnMAP (Environmental Mapping and Analysis Program) is a German hyperspectral satellite mission operated by the German Aerospace Center (DLR). Used in **Chapter 3** of Abdelhak's thesis for [[Reclamation Monitoring]] at Benguerir mine.
+
+---
+
+## Specifications
+
+| Parameter | Value |
+|-----------|-------|
+| Agency | DLR (Germany) |
+| Launch | April 2022 |
+| Orbit | SSO, 653 km altitude |
+| Revisit time | ~27 days (off-pointing: 4 days) |
+| Spectral range | 420–2450 nm (total) |
+| Bands | 242 (total sensor) |
+| Spatial resolution | 30 m |
+| Swath width | 30 km |
+| SNR | >400:1 (VNIR), >150:1 (SWIR) |
+| Data distribution | Free for science users |
+| Data level | L2A surface reflectance |
+
+---
+
+## Valid Bands After Preprocessing (from thesis manuscript)
+
+After masking bad bands for the Benguerir scene:
+- **189 valid bands, spanning 418–2445 nm**
+
+| Removed bands | Wavelength | Reason |
+|--------------|-----------|--------|
+| Detector transition | 1342–1391 nm | VNIR/SWIR gap |
+| Water vapor A | 1350–1450 nm | Atmospheric absorption |
+| Water vapor B | 1800–1950 nm | Atmospheric absorption |
+| Structural bad bands | Various | Scene NaN fraction > threshold |
+
+CRS: **EPSG:32629** (WGS84 UTM Zone 29N — Benguerir is ~32°N, 7.8°W)
+
+---
+
+## Comparison to PRISMA (Chapter 2)
+
+| Parameter | PRISMA (Ch.2) | EnMAP (Ch.3) |
+|-----------|--------------|--------------|
+| Agency | ASI (Italy) | DLR (Germany) |
+| Launch | 2019 | 2022 |
+| Total bands | ~239 | 242 |
+| Valid bands (thesis) | Used for ML | **189** |
+| Resolution | 30 m | 30 m |
+| SNR | Lower | Higher |
+| Data format | HDF5 | TIF + XML |
+
+**Why EnMAP for Ch.3?** Higher SNR, different acquisition date enabling backfilling impact assessment, dedicated quality masks.
+
+---
+
+## Pixel Quality Filtering (from manuscript)
+
+5-step preprocessing:
+1. Spectral masking (189 bands retained)
+2. Pixel flagging: nodata, negative reflectance (<0), saturation (>1.2), EnMAP quality layer
+3. Per-column median destriping (detector striping suppression)
+4. Shapefile alignment to EPSG:32629 via geopandas
+5. Zone pixel balancing: 32 pixels/zone (seed=42), from 49 RZ + 47 RWR valid pixels
+
+**Quality gate (6 criteria):** Valid L2A reflectance, correct wavelength masking, proper nodata/quality processing, ROI-scene overlap, minimum pixel count (both zones > 40 pixels), reflectance in 0–1.2 range. **Both ROI zones contained zero bad pixels.**
+
+---
+
+## Role in Thesis (Ch.3) — Summary of Results
+
+**Research question:** Can EnMAP detect and quantify the impact of backfilling on phosphate waste rock surface characteristics?
+
+**Answer from manuscript:**
+- All **189/189** valid bands show statistically significant zone separation (FDR q < 0.05)
+- Median effect size: **r = 0.859** (large)
+- Spatially blocked CV: **BAC = 0.984 ± 0.031; AUC = 1.000**
+- Permutation p = 0.002 (confirms non-random)
+- RPI: RZ=0.896, RWR=0.203, Spearman ρ=0.845
+
+**Conclusion (from thesis):**
+> "EnMAP Level-2A hyperspectral data at 30 m resolution provides sufficient spectral information to reliably discriminate reclaimed from undisturbed phosphate waste rock surfaces."
+
+---
+
+## Related Concepts
+- [[Hyperspectral Imaging]]
+- [[Spectral Unmixing VCA-FCLS]]
+- [[PRISMA Satellite]]
+- [[Reclamation Monitoring]]
+- [[Reclamation Progress Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/Gantour Basin.md
+
+---
+tags:
+created: '2026-05-24'
+---
+
+
+# Gantour Basin
+
+## Overview
+The Gantour Basin is one of Morocco's two major phosphate sedimentary basins (the other being Ouled Abdoun/Khouribga). It hosts the Benguerir and Youssoufia mine sites operated by OCP Group.
+
+---
+
+## Geography
+
+| Parameter | Value |
+|-----------|-------|
+| Location | Central Morocco, Marrakech-Safi region |
+| Approximate coordinates | ~32°N, ~7.5–8°W |
+| Area | ~1,600 km² (basin extent) |
+| Key city | Benguerir (study site) |
+| Distance from Marrakech | ~70 km north |
+
+---
+
+## Geological Setting
+
+**Formation:** Paleocene–Eocene sedimentary sequence (marine phosphate)
+
+**Stratigraphy (simplified):**
+```
+Top: Quaternary alluvium + lacustrine deposits
+     └─ Eocene marls and limestones
+     └─ Paleocene phosphate layers (economic horizon)
+          ├─ Phosphate series: francolite in marl/limestone matrix
+          ├─ Interbedded clays (illite, smectite)
+          └─ Carbonate-rich beds (calcite, dolomite)
+Bottom: Cretaceous basement
+```
+
+**Origin:** Upwelling marine current concentrated biogenic phosphate in shallow tropical sea (Tethys Ocean, Cretaceous-Paleocene). Organic matter decomposition released PO₄, which precipitated as carbonate fluorapatite (francolite).
+
+---
+
+## Mineralogy of the Deposit
+
+The economic mineral is **francolite** (carbonate fluorapatite): Ca₅[(PO₄)(CO₃)]₃F. Unlike pure fluorapatite, francolite has partial CO₃ for PO₄ substitution, giving it a distinctive mixed spectral signature.
+
+| Component | Role |
+|-----------|------|
+| Francolite | Economic phosphate mineral (ore) |
+| Calcite/dolomite | Carbonate gangue |
+| Illite/smectite | Clay gangue |
+| Quartz | Silica gangue |
+| Iron oxides | Accessory weathering products |
+
+---
+
+## Mining at Benguerir
+
+| Parameter | Value |
+|-----------|-------|
+| Operator | OCP Group (Office Chérifien des Phosphates) |
+| Mining method | Open-pit, strip mining |
+| Stripping ratio | ~3:1 (3 t waste per 1 t ore) |
+| Annual ore production | ~4 Mt/year (approx.) |
+| Annual waste generation | ~12.3 Mt/year |
+| Mine area (thesis study zone) | ~36 km² |
+
+**Waste rock piles:** Accumulated over decades of mining. Form prominent topographic features visible in satellite imagery. Subject of Abdelhak's thesis.
+
+---
+
+## Environmental Significance
+
+1. **Dust and aerosols:** Fine phosphate particles (PM10, PM2.5) from wind erosion of waste piles
+2. **Fluorine leaching:** F⁻ ions from fluorapatite mobilize in rain events → soil and groundwater concerns
+3. **Landscape rehabilitation:** OCP Group's sustainability program targets revegetation of all stable dumps
+4. **Carbon footprint:** Processing and transport of phosphate rock significant CO₂ source
+
+---
+
+## Morocco's Strategic Role
+Morocco holds ~70% of world's known phosphate reserves (primarily Gantour + Ouled Abdoun basins). This makes OCP Group a strategic geopolitical player in global food security (phosphate → fertilizer). Environmental management of waste rock is therefore a high-visibility priority.
+
+---
+
+## Related Concepts
+- [[OCP Group and Benguerir Mine]]
+- [[Phosphate Mine Waste]]
+- [[Mineral Assemblages]]
+- [[Reclamation Monitoring]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/Handheld XRF.md
+
+---
+tags:
+created: '2026-05-24'
+---
+
+
+# Handheld XRF (HHXRF)
+
+## Definition
+Handheld X-ray Fluorescence (HHXRF) is a portable geochemical analyzer that quantifies major and trace element concentrations in rocks, soils, and materials by measuring characteristic X-ray fluorescence emission. Combined with [[VNIR-SWIR Spectroscopy]] in Chapter 1, it provides direct elemental chemistry to complement spectral mineralogy.
+
+---
+
+## Physical Principle
+
+1. X-ray tube emits primary X-rays → excites atoms in the sample
+2. Each element emits characteristic fluorescence X-rays (unique energy per element)
+3. Energy-dispersive detector records spectrum
+4. Software converts intensities to concentrations using calibration standards
+
+**Key advantage:** Measures elements directly (Ca, P, Fe, Al, Si, K, Mg...) → oxide chemistry (CaO, P₂O₅, Fe₂O₃, etc.)
+
+---
+
+## Use in Abdelhak's Thesis
+
+### Chapter 1 (field measurements)
+- Paired with ASD FieldSpec 4 at same sample points
+- 104 samples measured
+- Provides "ground truth" chemistry to validate spectral mineralogy
+- **P₂O₅:** Key indicator of apatite/francolite content
+- **Fe₂O₃:** Iron oxide quantification
+- **Al₂O₃:** Clay mineral content proxy
+- **CaO:** Carbonate content proxy
+
+### Chapter 3 (XRF linkage in EnMAP analysis)
+- XRF data from managed zone (RZ) and unmanaged zone (RWR) samples
+- Linked to EnMAP pixels by GPS coordinates
+- Spearman correlation between VCA endmember abundances and XRF oxides
+- Used to calibrate the RPI ([[Reclamation Progress Index]])
+- Target oxides: CaO, SiO2, Al2O3, MgO, K2O, Na2O, P2O5, TiO2, MnO, Fe2O3
+
+---
+
+## XRF Data Files in Thesis
+- `Analyse XRF P (abdelhak) VL.xlsx` — field XRF data for all samples
+- `Copie de Managed zone.csv` (OneDrive) — XRF for RZ zone
+- `Copie de Unmanaged zone.csv` (OneDrive) — XRF for RWR zone
+
+---
+
+## Limitations of HHXRF
+
+| Limitation | Impact |
+|------------|--------|
+| Surface measurement only (~2mm depth) | May not represent bulk mineralogy |
+| Matrix effects | Accuracy lower for light elements (Mg, Al, Na) |
+| No structural info | Cannot distinguish polymorphs (calcite vs. aragonite) |
+| Calibration dependent | Field conditions vs. laboratory calibration |
+| Moisture sensitivity | Wet samples give different readings |
+
+**Why combine with spectroscopy?**
+HHXRF gives chemistry; spectroscopy gives mineralogy. Together: P₂O₅ → confirms phosphate content; Al-OH spectral feature → confirms clay mineralogy. Cross-validation strengthens both.
+
+---
+
+## HHXRF vs. Laboratory XRF
+| Feature | HHXRF | Lab XRF |
+|---------|-------|---------|
+| Speed | Seconds per point | Minutes per sample |
+| Portability | Yes | No |
+| Detection limits | Higher (1–10 ppm) | Lower (0.1–1 ppm) |
+| Accuracy | Good for major elements | Excellent |
+| Cost | No sample prep | Fusion bead prep |
+| Use | Field reconnaissance | Laboratory validation |
+
+---
+
+## Key Result
+The HHXRF-spectroscopy integration (Chapter 1) demonstrated that:
+- Spectral matching alone underestimates apatite (clay masking effect)
+- HHXRF P₂O₅ directly reveals phosphate content independently of surface spectral response
+- Combined approach achieves better characterization than either method alone
+- Published: Sensors 2025, doi:10.3390/s26010002
+
+---
+
+## Related Concepts
+- [[VNIR-SWIR Spectroscopy]]
+- [[Mineral Assemblages]]
+- [[Phosphate Mine Waste]]
+- [[Reclamation Progress Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/Jbel N'Zourk Copper Deposit.md
+
+---
+tags:
+created: '2026-06-23'
+summary: "Overview of the Jbel N'Zourk copper deposit located in the Bou Azzer El Graara inlier, Central Anti-Atlas, Morocco."
+---
+
+
+# Jbel N'Zourk Copper Deposit
+
+The **Jbel N'Zourk Copper Deposit** is a copper mineralized district located in the Bou Azzer El Graara inlier of the Central Anti-Atlas, Morocco, approximately 15 km northwest of Alougoum. The mineralization is hosted within the Adoudounian sedimentary cover.
+
+## Geological Setting
+* **Host Rock**: The deposit is hosted in the Adoudounian cover, which consists of carbonate formations (dolomites, calcites).
+* **Structural Control**: The ore bodies correspond to stockworks hosted in the **"folded band"** (bande plissée), generally oriented N160°.
+* **Deformation**: The mineralization is localized along the principal fault of Jbel N'Zourk and in the hinges of anticlinal folds. Trapped structures are attributed to late Variscan (Hercynian) deformation.
+
+## Mineralization Styles & Petrography
+Macroscopically, the copper ore displays a stratabound (stratiforme) appearance. However, microscopic analysis reveals that the ore occurs as mineralized veins parallel to the stratification, creating a stockwork texture.
+* **Fracture & Vein Filling**: Copper-bearing minerals occupy fractures, veinlets, and small karstic cavities.
+* **Disseminations**: Disseminated copper minerals are rarely observed within calcite and dolomite gangue minerals.
+
+## Source Reference
+* Indexed from pre-PhD archives: [PFE-EL MANSOUR.docx](file:///D:/Rapport,%20PFE%20et%20presentation/PFE%20JNZ/PFE-EL%20MANSOUR.docx)
+* Original project: [Abstract-Jbel N'Zourk.docx](file:///D:/Rapport,%20PFE%20et%20presentation/PFE%20JNZ/Abstract-Jbel%20N'Zourk.docx)
+
+---
+
+## Related Notes
+* [[Adoudounian Copper Mineralization]]
+* [[Microscopic Petrography of Copper Stockworks]]
+* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/OCP Group and Benguerir Mine.md
+
+---
+tags:
+created: '2026-06-08'
+---
+
+
+# OCP Group & Benguerir Mine
+
+## OCP Group
+- **Full name:** Office Chérifien des Phosphates (OCP Group)
+- **Headquarters:** Casablanca, Morocco
+- **Role:** World's largest phosphate exporter (~70% of global phosphate reserves in Morocco)
+- **Connection to Abdelhak:** Benguerir is an OCP mine. UM6P itself was founded by OCP. The research is directly relevant to their environmental management needs.
+
+## Benguerir Mine
+- **Location:** Benguerir, Marrakech-Safi region, Morocco
+- **Type:** Open-pit phosphate mine
+- **Context:** Active phosphate extraction generating large waste rock dumps
+- **Why it matters for thesis:** The waste rock dumps at Benguerir are the study site for mineralogical characterization and reclamation monitoring
+
+## Why This Site?
+1. Proximity to UM6P (university is literally in Benguerir, created by OCP)
+2. Large waste rock surface area — good for satellite-scale study (PRISMA 30m)
+3. Mineralogical diversity — phosphate ore, carbonates, clays, iron minerals
+4. Environmental importance — waste rock management is an OCP priority
+5. Data access — UM6P-OCP relationship facilitates ground truth collection
+
+## Phosphate Mineralogy at Benguerir
+Key minerals to characterize:
+- **Phosphate minerals:** fluorapatite, carbonate-fluorapatite (francolite)
+- **Carbonates:** calcite, dolomite (buffering capacity)
+- **Clay minerals:** kaolinite, smectite, illite
+- **Iron minerals:** goethite, hematite (AMD indicator)
+- **Accessory:** quartz, feldspar
+
+## Reclamation Context
+OCP is actively rehabilitating waste rock dumps — revegetation programs, capping.  
+Abdelhak's thesis monitors this process using PRISMA time series.
+
+## Related Pages
+- [[02_Academic & Work/thesis/Thesis Overview]]
+- [[04_Knowledge Base/wiki/concepts/Waste Rock Characterization]]
+- [[04_Knowledge Base/wiki/entities/PRISMA Satellite]]
+- UM6P (entity note not yet created)
+
+## Potential Industry Application
+OCP Group is a natural client for remote sensing consulting post-defense.  
+→ See [[03_Digital Life/money/Money Overview]] (Consulting stream)
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/PRISMA Satellite.md
+
+---
+tags:
+created: '2026-06-08'
+---
+
+
+# PRISMA Satellite
+
+## What It Is
+PRISMA (PRecursore IperSpettrale della Missione Applicativa) is the Italian Space Agency (ASI) hyperspectral satellite. Launched March 2019. One of the most capable civil hyperspectral satellites currently operating.
+
+## Technical Specs
+| Parameter | Value |
+|-----------|-------|
+| Spectral range | 400–2500 nm (VNIR + SWIR) |
+| Spectral bands | ~250 contiguous bands |
+| Spectral resolution | ~10 nm |
+| Spatial resolution | 30 m |
+| Swath width | 30 km |
+| Data format | **HDF5** |
+| Revisit time | ~29 days (at equator) |
+
+## Why Abdelhak Uses PRISMA
+- Full VNIR + SWIR coverage → essential for phosphate mineralogy in SWIR
+- Available for Moroccan study sites (Benguerir)
+- Relatively new → Abdelhak's thesis is among the first hyperspectral satellite studies of Moroccan phosphate mining
+
+## Data Format: HDF5
+PRISMA delivers data in HDF5 format — requires custom loading scripts.  
+Challenges solved during Abdelhak's thesis:
+- HDF5 indexing script developed
+- VNIR + SWIR cube fusion → NPZ format
+- Bad band removal (water vapor absorption at ~1400nm, ~1900nm)
+- Noisy band identification and removal
+
+→ See `thesis/code-notes/VNIR SWIR Fusion` (code notes not yet in vault)  
+→ See `thesis/code-notes/Bad Band Removal` (code notes not yet in vault)
+
+## Key Spectral Bands for Phosphate Mineralogy
+| Wavelength Region | Relevant Minerals |
+|------------------|------------------|
+| ~900–1000 nm (NIR) | Iron oxides, goethite, hematite |
+| ~2200 nm (SWIR) | Al-OH clays, kaolinite, alunite |
+| ~2300 nm (SWIR) | Carbonates, Mg-OH, dolomite |
+| ~2100–2200 nm | Phosphate minerals (specific features) |
+| ~1400, 1900 nm | Water/OH (remove — atmosphere) |
+
+## PRISMA vs. Other Sensors
+| Sensor | Bands | Resolution | Notes |
+|--------|-------|------------|-------|
+| PRISMA | ~250 | 30m | ✅ Abdelhak's sensor |
+| Sentinel-2 | 13 | 10-60m | Too few bands for mineralogy |
+| EnMAP | 244 | 30m | Higher SNR, newer (2022) |
+| AVIRIS | 224 | variable | Airborne, not satellite |
+| HyMap | 128 | variable | Airborne |
+
+## Related Pages
+- [[04_Knowledge Base/wiki/concepts/Hyperspectral Imaging]]
+- [[04_Knowledge Base/wiki/concepts/Waste Rock Characterization]]
+- [[04_Knowledge Base/wiki/concepts/Spectral Analysis]]
+- [[02_Academic & Work/thesis/Thesis Overview]]
+
+## Sources
+*(Add papers about PRISMA applications as you ingest them)*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/South Benguerir Phosphate Deposit.md
+
+---
+tags:
+created: '2026-06-23'
+summary: "Overview of the South Benguerir phosphate deposit within the Ganntour Basin, detailing its Maastrichtian-Lutetian stratigraphy, mineralogy, and paleontology."
+---
+
+
+# South Benguerir Phosphate Deposit
+
+The **South Benguerir Phosphate Deposit** corresponds to the southern segment of the Benguerir mine, situated in the central portion of the Gantour Basin, Morocco. The sedimentary sequence spans the Maastrichtian to Lutetian ages.
+
+## Stratigraphy & Depositional Environment
+The sedimentary series consists of concordant, slightly undulated strata deposited in a quiet, low-energy marine environment. The main phosphate layers defined in the mining stratigraphy include:
+* **Upper sequence**: SB, SA1, SA2, SA3, DSP, C0, C1, C2, C3, C4
+* **Lower sequence**: C5 (subdivided into Upper and Lower C5) and C6
+The upper levels (SB to C4) are completely eroded in the northwestern portion of the area.
+
+## Mineralogy & Paleontological Content
+Scanning Electron Microscopy (SEM) analyses show that the phosphate ore contains:
+* **Primary Phosphate Minerals**: Apatite, carbonate fluorapatite (francolite), and hydroxyapatite.
+* **Gangue Minerals**: Calcite, dolomite, quartz, iron hydroxides, and various clay minerals.
+* **Fossils**: The layers are highly fossiliferous, characterized by abundant vertebrate bone debris and shark teeth, including:
+  * *Odonlaspis tingilana*
+  * *Cretolamna maroccana*
+  * *Squalicorax pristodontus*
+  * *Eremiasaurus heterodontus*
+
+## Structural Features & Reserve Estimates
+* **Structure**: The layers exhibit a gentle dip to the south with a central flexure.
+* **Local Reserve Calculations**: An early 2017 study estimated localized reserves for this South sector at **over 328 million tons**, using GIS and GDM software database mapping.
+
+> [!WARNING]
+> **Data Discrepancy (Thesis vs. Historical Stage Report)**:
+> The canonical thesis manuscript [[Thesis Manuscript-Abdelhak EL MANSOUR 2026.docx|Thesis Manuscript (2026)]] does not isolate or report the 328 Mt reserve figure for the "South Mine" segment. The thesis instead details Morocco's national reserves (~50 billion tonnes / 70% of global reserves) and describes the broader open-pit mine (covering 36 km²). The 328 Mt figure is preserved here strictly as historical context from the 2017 report. See [[04_Archives/D-Drive/Data Discrepancy Log|Data Discrepancy Log]] for details.
+
+## Source Reference
+* Pre-PhD document: [étude géominiére par le Listing case de la mine Sud de Benguérir Version Final.docx](file:///D:/Rapport,%20PFE%20et%20presentation/%C3%A9tude%20g%C3%A9omini%C3%A8re%20par%20le%20Listing%20case%20de%20la%20mine%20Sud%20de%20Bengu%C3%A9rir%20Version%20Final.docx)
+
+---
+
+## Related Notes
+* [[Ganntour Basin Phosphatogenesis]]
+* [[Listing Case Reserve Estimation]]
+* [[04_Knowledge Base/wiki/concepts/Gantour Basin and Benguerir Mine Geological Setting|Gantour Basin and Benguerir Mine Geological Setting]]
+* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/Tiouit Gold Deposit.md
+
+---
+tags:
+created: '2026-06-23'
+summary: "Overview of the Tiouit gold deposit in the Jbel Saghro massif, Anti-Atlas, Morocco, associated with Proterozoic granodioritic plutonism."
+---
+
+
+# Tiouit Gold Deposit
+
+The **Tiouit Gold Deposit** is a gold-copper-silver deposit situated on the southern slope of the northeastern side of the Jbel Saghro massif (Anti-Atlas oriental, Morocco). It is located approximately 35 km southeast of Boumalne Dades and 150 km east-northeast of Ouarzazate. 
+
+Tiouit is historically significant as one of the few Moroccan mines where gold has been the primary commodity produced, with copper and silver as secondary products.
+
+## Geological Setting
+* **Host Rock**: The ore is hosted in an intrusive Proterozoic II (PII) superior pluton, which is primarily granodioritic in composition with quartz monzodiorite border facies. This pluton intrudes a metavolcanosedimentary series.
+* **Structural Control**: The mineralized bodies occur as subhorizontal, lenticular veins within a mylonitized shear zone.
+* **Tectonic Context**: Geochemical analysis indicates the host granodiorite has a calc-alkaline affinity, forming part of a volcanic arc associated with Proterozoic subduction.
+
+## Mineralization Styles & Alteration
+* **Morphology**: Mineralization occurs in various forms: stockworks, veins within quartz veins, lenticular sulphide bands, and disseminations.
+* **Ore Mineralogy**: Sulfide minerals include pyrite and chalcopyrite. Electrum (gold-silver alloy) is microscopically observed in association with chalcopyrite, often enclosed within hematite. Chalcopyrite also occurs as inclusions in sphalerite.
+* **Hydrothermal Alteration**: The ore zones are characterized by prominent alteration halos comprising:
+  * Chlorite zones
+  * Hematite zones
+  * Mixed chlorite-hematite zones
+* **Formation Conditions**: Fluid inclusion studies indicate the mineralizing fluids deposited ore at temperatures ranging from **150°C to 300°C**.
+
+## Source Reference
+* Pre-PhD document: [Tiouit 2016.docx](file:///D:/Rapport,%20PFE%20et%20presentation/TIOUIT%20SUJET/Tiouit%202016.docx) (referencing earlier work by A. Al Ansari, 1997).
+
+---
+
+## Related Notes
+* [[Tiouit Hydrothermal Alteration]]
+* [[Anti-Atlas Pluton Geochemical Classification]]
+* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/Touroug Baryte Deposit.md
+
+---
+tags:
+created: '2026-06-23'
+summary: "Overview of the Touroug baryte deposit in the eastern Anti-Atlas, Morocco, detailing its stratigraphy, vein morphology, and Triassic extensional origin."
+---
+
+
+# Touroug Baryte Deposit
+
+The **Touroug Baryte Deposit** is one of the most significant baryte ($\text{BaSO}_4$) mining districts in the eastern Anti-Atlas of Morocco (Tafilalet-Ougnat domain). It is exploited by the MNFGROUPE.
+
+## Geological & Stratigraphic Setting
+The baryte mineralization is hosted in two primary stratigraphic units:
+1. **Socle (Basement)**: Rhyolitic volcanic rocks belonging to the upper Neoproterozoic (PIII) sequence.
+2. **Couverture (Cover)**: Lower Cambrian terminal sandstones (grès terminaux).
+
+## Mineralization Style
+* **Vein Morphology**: The ore bodies correspond to extensive veins (filons) of hydrothermal origin.
+* **Ore Textures**: Massive, banded (rubanées), and brecciated (bréchiques) textures are common, indicating episodic fluid pressure and opening events.
+* **Tectonic Trigger**: Vein opening and mineralization occurred during a major **Triassic extensional phase** related to the opening of the Central Atlantic.
+
+## Fluid Ingress & Deposition
+* Mineralization is attributed to a mixture of deep, warm, barium-rich hydrothermal fluids rising through structural conduits and cool, sulfate-rich superficial waters at low temperatures.
+
+## Source Reference
+* Pre-PhD document: [Barytine de TOUROUG.DOCX](file:///D:/Rapport,%20PFE%20et%20presentation/Barytine%20de%20TOUROUG.DOCX)
+
+---
+
+## Related Notes
+* [[Triassic Extensional Vein Formation]]
+* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/entities/X'Pert HighScore Plus.md
+
+---
+tags:
+date: 2026-06-13
+summary: "A software application developed by PANalytical used for mineral phase identification, Rietveld refinement, and crystallographic analysis of XRD data."
+aliases:
+---
+
+
+# X'Pert HighScore Plus
+
+## Definition
+**X'Pert HighScore Plus** (developed by PANalytical, now Malvern Panalytical) is a standard desktop application used for analyzing X-ray powder diffraction (XRD) patterns. It integrates phase identification (search/match), profile fitting, pattern treatment, and advanced crystallographic analysis—including quantitative phase analysis using the Rietveld refinement method.
+
+## Key Capabilities & Workflow
+
+```mermaid
+graph TD
+    A["Raw Diffractogram (.raw / .xy / .xrdml)"] --> B["Pattern Treatment: Background & Peak Search"]
+    B --> C["Search/Match Phase Identification"]
+    C -->|JCPDS PDF-2 Database| D["Candidate Phase Selection (Calcite, Quartz, Apatite)"]
+    D --> E["Rietveld Refinement & Profile Matching"]
+    E --> F["Quantitative Analysis (Weight %) & Unit Cell Parameters"]
+```
+
+### 1. Database Integration
+HighScore Plus relies on reference databases to match measured peaks with crystallographic standards. The software in [D:\PHD-1st\Xpert highscore\](file:///D:/PHD-1st/Xpert%20highscore/) uses the **JCPDS PDF-2 database** (Joint Committee on Powder Diffraction Standards / ICDD), containing standard powder diffraction file cards:
+*   `PDF2.DAT`: The primary JCPDS compiled binary database.
+*   `ReferenceDatabase.PDB`: Converted indexes used by the HighScore engine for fast searching and matching.
+
+### 2. Search/Match Algorithm
+Compares the $d$-spacings ($2\theta$ angles) and relative intensities of peaks in the experimental diffractogram against the reference cards in the PDF database. Candidate phases are scored based on the alignment of peak positions and matching chemistry constraints.
+
+### 3. Quantitative Rietveld Refinement
+Performs full-pattern fitting by adjusting crystallographic structures (atomic positions, unit cell dimensions, crystallite size, microstrain, thermal parameters) and instrument parameters to minimize the difference between the observed and simulated XRD patterns. It outputs the relative weight percentages ($\text{Wt}\%$) of the identified mineral phases.
+
+## Applications
+In the first year of the PhD, Abdelhak used HighScore Plus to analyze raw scans (`.raw` and `.xy` files in [RE__Analyses_DRX](file:///D:/PHD-1st/RE__Analyses_DRX/)) of waste rock samples from Panel 2 of the Benguerir mine. This analysis quantitatively verified the mineral components (e.g., Calcite, Dolomite, Palygorskite, Quartz, Fluorapatite) validating the 4-class mineralogy validation scheme of Chapter 1.
+
+## Links
+- [[04_Archives/D-Drive/D-Drive — PHD-1st]]
+- [[04_Knowledge Base/wiki/concepts/X-Ray Diffraction (XRD) in Mineralogy]]
+- [[04_Knowledge Base/wiki/concepts/Rietveld Refinement in XRD]]
+- [[04_Knowledge Base/wiki/concepts/Data Asset — PHD-1st XRD Reports]]
+- [[04_Knowledge Base/wiki/sources/NBSAIDS83_Manual]]
 
 
 
@@ -10722,1260 +11439,6 @@ created: '2026-06-09'
 
 
 
-## 📄 File: 04_Knowledge Base/wiki/entities/ECOSTRESS Spectral Library.md
-
----
-tags:
-created: '2026-06-12'
-summary: "Overview of the ECOSTRESS Spectral Library (formerly ASTER), a comprehensive reference database used for mineral and vegetation spectroscopy."
----
-
-
-# ECOSTRESS Spectral Library
-
-The **ECOSTRESS Spectral Library** is a comprehensive public repository of laboratory-measured reflectance spectra covering a wide spectral range from the Visible to Shortwave Infrared (VSWIR) to the Thermal Infrared (TIR) ($0.35\ \mu\text{m}$ to $15.4\ \mu\text{m}$). It is maintained jointly by NASA's Jet Propulsion Laboratory (JPL) and the USGS.
-
-## Origin and Evolution
-* **ASTER Library roots**: The database evolved from the **ASTER (Advanced Spaceborne Thermal Emission and Reflection Radiometer) Spectral Library Version 2.0**.
-* **ECOSTRESS expansion**: In support of the ECOSTRESS (ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station) mission launched in June 2018, the library was expanded to include extensive leaf-level and canopy spectra of green vegetation and non-photosynthetic vegetation (NPV). 
-* **Renaming**: With the addition of these biological spectra, the repository was renamed the **ECOSTRESS Spectral Library Version 1.0**.
-
-## Core Content Classes
-The library contains over 3,000 spectra classified into key material types:
-1. **Minerals**: Pure mineral specimens (carbonate, silicate, phosphate, sulfate, etc.) measured under controlled laboratory settings.
-2. **Rocks**: Igneous, metamorphic, and sedimentary rocks.
-3. **Soils**: Various soil types with different moisture and organic contents.
-4. **Vegetation**: Leaf-level spectra (VIS/SWIR and TIR) and non-photosynthetic vegetation (NPV).
-5. **Water, Ice, and Snow**: Reflectance/emittance baselines.
-6. **Man-made Materials**: Concrete, asphalt, paint, and other urban surfaces.
-
-## Significance in the Thesis
-In the context of the thesis (specifically Chapter 1/[[04_Knowledge Base/wiki/concepts/Spectral Library Matching|Spectral Library Matching]]), the ECOSTRESS library serves as the master database of reference profiles used to validate and identify mineral groups in physical field samples.
-
-> [!NOTE]
-> * **Thesis Numbers Verification**: The total number of loaded ECOSTRESS spectra for the Chapter 1 pipeline (**1,609 spectra**) has been verified against the thesis numbers database in [[02_Academic & Work/thesis/defense-prep/Defense Strategy|Defense Strategy (Ch.1 ECOSTRESS spectra total loaded)]].
-> * The physical copy of the library on the physical `D:` drive is registered at [[04_Archives/D-Drive/D-Drive — ecospeclib|D-Drive — ecospeclib]] (`D:\ecospeclib-1727712223018`, containing 3,105 files).
-
----
-
-## Related Notes
-* [[04_Knowledge Base/wiki/concepts/Spectral Library Matching|Spectral Library Matching]]
-* [[04_Knowledge Base/wiki/concepts/Spectral Analysis|Spectral Analysis]]
-* [[04_Knowledge Base/wiki/concepts/ECOSTRESS Library File Structure and Naming|ECOSTRESS Library File Structure and Naming]]
-* [[04_Knowledge Base/wiki/concepts/ECOSTRESS Application in Thesis Chapter 1|ECOSTRESS Application in Thesis Chapter 1]]
-* [[04_Archives/D-Drive/D-Drive — ecospeclib|D-Drive — ecospeclib Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/EnMAP Satellite.md
-
----
-tags:
-created: '2026-05-24'
----
-
-
-# EnMAP Satellite
-
-## Overview
-EnMAP (Environmental Mapping and Analysis Program) is a German hyperspectral satellite mission operated by the German Aerospace Center (DLR). Used in **Chapter 3** of Abdelhak's thesis for [[Reclamation Monitoring]] at Benguerir mine.
-
----
-
-## Specifications
-
-| Parameter | Value |
-|-----------|-------|
-| Agency | DLR (Germany) |
-| Launch | April 2022 |
-| Orbit | SSO, 653 km altitude |
-| Revisit time | ~27 days (off-pointing: 4 days) |
-| Spectral range | 420–2450 nm (total) |
-| Bands | 242 (total sensor) |
-| Spatial resolution | 30 m |
-| Swath width | 30 km |
-| SNR | >400:1 (VNIR), >150:1 (SWIR) |
-| Data distribution | Free for science users |
-| Data level | L2A surface reflectance |
-
----
-
-## Valid Bands After Preprocessing (from thesis manuscript)
-
-After masking bad bands for the Benguerir scene:
-- **189 valid bands, spanning 418–2445 nm**
-
-| Removed bands | Wavelength | Reason |
-|--------------|-----------|--------|
-| Detector transition | 1342–1391 nm | VNIR/SWIR gap |
-| Water vapor A | 1350–1450 nm | Atmospheric absorption |
-| Water vapor B | 1800–1950 nm | Atmospheric absorption |
-| Structural bad bands | Various | Scene NaN fraction > threshold |
-
-CRS: **EPSG:32629** (WGS84 UTM Zone 29N — Benguerir is ~32°N, 7.8°W)
-
----
-
-## Comparison to PRISMA (Chapter 2)
-
-| Parameter | PRISMA (Ch.2) | EnMAP (Ch.3) |
-|-----------|--------------|--------------|
-| Agency | ASI (Italy) | DLR (Germany) |
-| Launch | 2019 | 2022 |
-| Total bands | ~239 | 242 |
-| Valid bands (thesis) | Used for ML | **189** |
-| Resolution | 30 m | 30 m |
-| SNR | Lower | Higher |
-| Data format | HDF5 | TIF + XML |
-
-**Why EnMAP for Ch.3?** Higher SNR, different acquisition date enabling backfilling impact assessment, dedicated quality masks.
-
----
-
-## Pixel Quality Filtering (from manuscript)
-
-5-step preprocessing:
-1. Spectral masking (189 bands retained)
-2. Pixel flagging: nodata, negative reflectance (<0), saturation (>1.2), EnMAP quality layer
-3. Per-column median destriping (detector striping suppression)
-4. Shapefile alignment to EPSG:32629 via geopandas
-5. Zone pixel balancing: 32 pixels/zone (seed=42), from 49 RZ + 47 RWR valid pixels
-
-**Quality gate (6 criteria):** Valid L2A reflectance, correct wavelength masking, proper nodata/quality processing, ROI-scene overlap, minimum pixel count (both zones > 40 pixels), reflectance in 0–1.2 range. **Both ROI zones contained zero bad pixels.**
-
----
-
-## Role in Thesis (Ch.3) — Summary of Results
-
-**Research question:** Can EnMAP detect and quantify the impact of backfilling on phosphate waste rock surface characteristics?
-
-**Answer from manuscript:**
-- All **189/189** valid bands show statistically significant zone separation (FDR q < 0.05)
-- Median effect size: **r = 0.859** (large)
-- Spatially blocked CV: **BAC = 0.984 ± 0.031; AUC = 1.000**
-- Permutation p = 0.002 (confirms non-random)
-- RPI: RZ=0.896, RWR=0.203, Spearman ρ=0.845
-
-**Conclusion (from thesis):**
-> "EnMAP Level-2A hyperspectral data at 30 m resolution provides sufficient spectral information to reliably discriminate reclaimed from undisturbed phosphate waste rock surfaces."
-
----
-
-## Related Concepts
-- [[Hyperspectral Imaging]]
-- [[Spectral Unmixing VCA-FCLS]]
-- [[PRISMA Satellite]]
-- [[Reclamation Monitoring]]
-- [[Reclamation Progress Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/Gantour Basin.md
-
----
-tags:
-created: '2026-05-24'
----
-
-
-# Gantour Basin
-
-## Overview
-The Gantour Basin is one of Morocco's two major phosphate sedimentary basins (the other being Ouled Abdoun/Khouribga). It hosts the Benguerir and Youssoufia mine sites operated by OCP Group.
-
----
-
-## Geography
-
-| Parameter | Value |
-|-----------|-------|
-| Location | Central Morocco, Marrakech-Safi region |
-| Approximate coordinates | ~32°N, ~7.5–8°W |
-| Area | ~1,600 km² (basin extent) |
-| Key city | Benguerir (study site) |
-| Distance from Marrakech | ~70 km north |
-
----
-
-## Geological Setting
-
-**Formation:** Paleocene–Eocene sedimentary sequence (marine phosphate)
-
-**Stratigraphy (simplified):**
-```
-Top: Quaternary alluvium + lacustrine deposits
-     └─ Eocene marls and limestones
-     └─ Paleocene phosphate layers (economic horizon)
-          ├─ Phosphate series: francolite in marl/limestone matrix
-          ├─ Interbedded clays (illite, smectite)
-          └─ Carbonate-rich beds (calcite, dolomite)
-Bottom: Cretaceous basement
-```
-
-**Origin:** Upwelling marine current concentrated biogenic phosphate in shallow tropical sea (Tethys Ocean, Cretaceous-Paleocene). Organic matter decomposition released PO₄, which precipitated as carbonate fluorapatite (francolite).
-
----
-
-## Mineralogy of the Deposit
-
-The economic mineral is **francolite** (carbonate fluorapatite): Ca₅[(PO₄)(CO₃)]₃F. Unlike pure fluorapatite, francolite has partial CO₃ for PO₄ substitution, giving it a distinctive mixed spectral signature.
-
-| Component | Role |
-|-----------|------|
-| Francolite | Economic phosphate mineral (ore) |
-| Calcite/dolomite | Carbonate gangue |
-| Illite/smectite | Clay gangue |
-| Quartz | Silica gangue |
-| Iron oxides | Accessory weathering products |
-
----
-
-## Mining at Benguerir
-
-| Parameter | Value |
-|-----------|-------|
-| Operator | OCP Group (Office Chérifien des Phosphates) |
-| Mining method | Open-pit, strip mining |
-| Stripping ratio | ~3:1 (3 t waste per 1 t ore) |
-| Annual ore production | ~4 Mt/year (approx.) |
-| Annual waste generation | ~12.3 Mt/year |
-| Mine area (thesis study zone) | ~36 km² |
-
-**Waste rock piles:** Accumulated over decades of mining. Form prominent topographic features visible in satellite imagery. Subject of Abdelhak's thesis.
-
----
-
-## Environmental Significance
-
-1. **Dust and aerosols:** Fine phosphate particles (PM10, PM2.5) from wind erosion of waste piles
-2. **Fluorine leaching:** F⁻ ions from fluorapatite mobilize in rain events → soil and groundwater concerns
-3. **Landscape rehabilitation:** OCP Group's sustainability program targets revegetation of all stable dumps
-4. **Carbon footprint:** Processing and transport of phosphate rock significant CO₂ source
-
----
-
-## Morocco's Strategic Role
-Morocco holds ~70% of world's known phosphate reserves (primarily Gantour + Ouled Abdoun basins). This makes OCP Group a strategic geopolitical player in global food security (phosphate → fertilizer). Environmental management of waste rock is therefore a high-visibility priority.
-
----
-
-## Related Concepts
-- [[OCP Group and Benguerir Mine]]
-- [[Phosphate Mine Waste]]
-- [[Mineral Assemblages]]
-- [[Reclamation Monitoring]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/Handheld XRF.md
-
----
-tags:
-created: '2026-05-24'
----
-
-
-# Handheld XRF (HHXRF)
-
-## Definition
-Handheld X-ray Fluorescence (HHXRF) is a portable geochemical analyzer that quantifies major and trace element concentrations in rocks, soils, and materials by measuring characteristic X-ray fluorescence emission. Combined with [[VNIR-SWIR Spectroscopy]] in Chapter 1, it provides direct elemental chemistry to complement spectral mineralogy.
-
----
-
-## Physical Principle
-
-1. X-ray tube emits primary X-rays → excites atoms in the sample
-2. Each element emits characteristic fluorescence X-rays (unique energy per element)
-3. Energy-dispersive detector records spectrum
-4. Software converts intensities to concentrations using calibration standards
-
-**Key advantage:** Measures elements directly (Ca, P, Fe, Al, Si, K, Mg...) → oxide chemistry (CaO, P₂O₅, Fe₂O₃, etc.)
-
----
-
-## Use in Abdelhak's Thesis
-
-### Chapter 1 (field measurements)
-- Paired with ASD FieldSpec 4 at same sample points
-- 104 samples measured
-- Provides "ground truth" chemistry to validate spectral mineralogy
-- **P₂O₅:** Key indicator of apatite/francolite content
-- **Fe₂O₃:** Iron oxide quantification
-- **Al₂O₃:** Clay mineral content proxy
-- **CaO:** Carbonate content proxy
-
-### Chapter 3 (XRF linkage in EnMAP analysis)
-- XRF data from managed zone (RZ) and unmanaged zone (RWR) samples
-- Linked to EnMAP pixels by GPS coordinates
-- Spearman correlation between VCA endmember abundances and XRF oxides
-- Used to calibrate the RPI ([[Reclamation Progress Index]])
-- Target oxides: CaO, SiO2, Al2O3, MgO, K2O, Na2O, P2O5, TiO2, MnO, Fe2O3
-
----
-
-## XRF Data Files in Thesis
-- `Analyse XRF P (abdelhak) VL.xlsx` — field XRF data for all samples
-- `Copie de Managed zone.csv` (OneDrive) — XRF for RZ zone
-- `Copie de Unmanaged zone.csv` (OneDrive) — XRF for RWR zone
-
----
-
-## Limitations of HHXRF
-
-| Limitation | Impact |
-|------------|--------|
-| Surface measurement only (~2mm depth) | May not represent bulk mineralogy |
-| Matrix effects | Accuracy lower for light elements (Mg, Al, Na) |
-| No structural info | Cannot distinguish polymorphs (calcite vs. aragonite) |
-| Calibration dependent | Field conditions vs. laboratory calibration |
-| Moisture sensitivity | Wet samples give different readings |
-
-**Why combine with spectroscopy?**
-HHXRF gives chemistry; spectroscopy gives mineralogy. Together: P₂O₅ → confirms phosphate content; Al-OH spectral feature → confirms clay mineralogy. Cross-validation strengthens both.
-
----
-
-## HHXRF vs. Laboratory XRF
-| Feature | HHXRF | Lab XRF |
-|---------|-------|---------|
-| Speed | Seconds per point | Minutes per sample |
-| Portability | Yes | No |
-| Detection limits | Higher (1–10 ppm) | Lower (0.1–1 ppm) |
-| Accuracy | Good for major elements | Excellent |
-| Cost | No sample prep | Fusion bead prep |
-| Use | Field reconnaissance | Laboratory validation |
-
----
-
-## Key Result
-The HHXRF-spectroscopy integration (Chapter 1) demonstrated that:
-- Spectral matching alone underestimates apatite (clay masking effect)
-- HHXRF P₂O₅ directly reveals phosphate content independently of surface spectral response
-- Combined approach achieves better characterization than either method alone
-- Published: Sensors 2025, doi:10.3390/s26010002
-
----
-
-## Related Concepts
-- [[VNIR-SWIR Spectroscopy]]
-- [[Mineral Assemblages]]
-- [[Phosphate Mine Waste]]
-- [[Reclamation Progress Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/Jbel N'Zourk Copper Deposit.md
-
----
-tags:
-created: '2026-06-23'
-summary: "Overview of the Jbel N'Zourk copper deposit located in the Bou Azzer El Graara inlier, Central Anti-Atlas, Morocco."
----
-
-
-# Jbel N'Zourk Copper Deposit
-
-The **Jbel N'Zourk Copper Deposit** is a copper mineralized district located in the Bou Azzer El Graara inlier of the Central Anti-Atlas, Morocco, approximately 15 km northwest of Alougoum. The mineralization is hosted within the Adoudounian sedimentary cover.
-
-## Geological Setting
-* **Host Rock**: The deposit is hosted in the Adoudounian cover, which consists of carbonate formations (dolomites, calcites).
-* **Structural Control**: The ore bodies correspond to stockworks hosted in the **"folded band"** (bande plissée), generally oriented N160°.
-* **Deformation**: The mineralization is localized along the principal fault of Jbel N'Zourk and in the hinges of anticlinal folds. Trapped structures are attributed to late Variscan (Hercynian) deformation.
-
-## Mineralization Styles & Petrography
-Macroscopically, the copper ore displays a stratabound (stratiforme) appearance. However, microscopic analysis reveals that the ore occurs as mineralized veins parallel to the stratification, creating a stockwork texture.
-* **Fracture & Vein Filling**: Copper-bearing minerals occupy fractures, veinlets, and small karstic cavities.
-* **Disseminations**: Disseminated copper minerals are rarely observed within calcite and dolomite gangue minerals.
-
-## Source Reference
-* Indexed from pre-PhD archives: [PFE-EL MANSOUR.docx](file:///D:/Rapport,%20PFE%20et%20presentation/PFE%20JNZ/PFE-EL%20MANSOUR.docx)
-* Original project: [Abstract-Jbel N'Zourk.docx](file:///D:/Rapport,%20PFE%20et%20presentation/PFE%20JNZ/Abstract-Jbel%20N'Zourk.docx)
-
----
-
-## Related Notes
-* [[Adoudounian Copper Mineralization]]
-* [[Microscopic Petrography of Copper Stockworks]]
-* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/OCP Group and Benguerir Mine.md
-
----
-tags:
-created: '2026-06-08'
----
-
-
-# OCP Group & Benguerir Mine
-
-## OCP Group
-- **Full name:** Office Chérifien des Phosphates (OCP Group)
-- **Headquarters:** Casablanca, Morocco
-- **Role:** World's largest phosphate exporter (~70% of global phosphate reserves in Morocco)
-- **Connection to Abdelhak:** Benguerir is an OCP mine. UM6P itself was founded by OCP. The research is directly relevant to their environmental management needs.
-
-## Benguerir Mine
-- **Location:** Benguerir, Marrakech-Safi region, Morocco
-- **Type:** Open-pit phosphate mine
-- **Context:** Active phosphate extraction generating large waste rock dumps
-- **Why it matters for thesis:** The waste rock dumps at Benguerir are the study site for mineralogical characterization and reclamation monitoring
-
-## Why This Site?
-1. Proximity to UM6P (university is literally in Benguerir, created by OCP)
-2. Large waste rock surface area — good for satellite-scale study (PRISMA 30m)
-3. Mineralogical diversity — phosphate ore, carbonates, clays, iron minerals
-4. Environmental importance — waste rock management is an OCP priority
-5. Data access — UM6P-OCP relationship facilitates ground truth collection
-
-## Phosphate Mineralogy at Benguerir
-Key minerals to characterize:
-- **Phosphate minerals:** fluorapatite, carbonate-fluorapatite (francolite)
-- **Carbonates:** calcite, dolomite (buffering capacity)
-- **Clay minerals:** kaolinite, smectite, illite
-- **Iron minerals:** goethite, hematite (AMD indicator)
-- **Accessory:** quartz, feldspar
-
-## Reclamation Context
-OCP is actively rehabilitating waste rock dumps — revegetation programs, capping.  
-Abdelhak's thesis monitors this process using PRISMA time series.
-
-## Related Pages
-- [[02_Academic & Work/thesis/Thesis Overview]]
-- [[04_Knowledge Base/wiki/concepts/Waste Rock Characterization]]
-- [[04_Knowledge Base/wiki/entities/PRISMA Satellite]]
-- UM6P (entity note not yet created)
-
-## Potential Industry Application
-OCP Group is a natural client for remote sensing consulting post-defense.  
-→ See [[03_Digital Life/money/Money Overview]] (Consulting stream)
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/PRISMA Satellite.md
-
----
-tags:
-created: '2026-06-08'
----
-
-
-# PRISMA Satellite
-
-## What It Is
-PRISMA (PRecursore IperSpettrale della Missione Applicativa) is the Italian Space Agency (ASI) hyperspectral satellite. Launched March 2019. One of the most capable civil hyperspectral satellites currently operating.
-
-## Technical Specs
-| Parameter | Value |
-|-----------|-------|
-| Spectral range | 400–2500 nm (VNIR + SWIR) |
-| Spectral bands | ~250 contiguous bands |
-| Spectral resolution | ~10 nm |
-| Spatial resolution | 30 m |
-| Swath width | 30 km |
-| Data format | **HDF5** |
-| Revisit time | ~29 days (at equator) |
-
-## Why Abdelhak Uses PRISMA
-- Full VNIR + SWIR coverage → essential for phosphate mineralogy in SWIR
-- Available for Moroccan study sites (Benguerir)
-- Relatively new → Abdelhak's thesis is among the first hyperspectral satellite studies of Moroccan phosphate mining
-
-## Data Format: HDF5
-PRISMA delivers data in HDF5 format — requires custom loading scripts.  
-Challenges solved during Abdelhak's thesis:
-- HDF5 indexing script developed
-- VNIR + SWIR cube fusion → NPZ format
-- Bad band removal (water vapor absorption at ~1400nm, ~1900nm)
-- Noisy band identification and removal
-
-→ See `thesis/code-notes/VNIR SWIR Fusion` (code notes not yet in vault)  
-→ See `thesis/code-notes/Bad Band Removal` (code notes not yet in vault)
-
-## Key Spectral Bands for Phosphate Mineralogy
-| Wavelength Region | Relevant Minerals |
-|------------------|------------------|
-| ~900–1000 nm (NIR) | Iron oxides, goethite, hematite |
-| ~2200 nm (SWIR) | Al-OH clays, kaolinite, alunite |
-| ~2300 nm (SWIR) | Carbonates, Mg-OH, dolomite |
-| ~2100–2200 nm | Phosphate minerals (specific features) |
-| ~1400, 1900 nm | Water/OH (remove — atmosphere) |
-
-## PRISMA vs. Other Sensors
-| Sensor | Bands | Resolution | Notes |
-|--------|-------|------------|-------|
-| PRISMA | ~250 | 30m | ✅ Abdelhak's sensor |
-| Sentinel-2 | 13 | 10-60m | Too few bands for mineralogy |
-| EnMAP | 244 | 30m | Higher SNR, newer (2022) |
-| AVIRIS | 224 | variable | Airborne, not satellite |
-| HyMap | 128 | variable | Airborne |
-
-## Related Pages
-- [[04_Knowledge Base/wiki/concepts/Hyperspectral Imaging]]
-- [[04_Knowledge Base/wiki/concepts/Waste Rock Characterization]]
-- [[04_Knowledge Base/wiki/concepts/Spectral Analysis]]
-- [[02_Academic & Work/thesis/Thesis Overview]]
-
-## Sources
-*(Add papers about PRISMA applications as you ingest them)*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/South Benguerir Phosphate Deposit.md
-
----
-tags:
-created: '2026-06-23'
-summary: "Overview of the South Benguerir phosphate deposit within the Ganntour Basin, detailing its Maastrichtian-Lutetian stratigraphy, mineralogy, and paleontology."
----
-
-
-# South Benguerir Phosphate Deposit
-
-The **South Benguerir Phosphate Deposit** corresponds to the southern segment of the Benguerir mine, situated in the central portion of the Gantour Basin, Morocco. The sedimentary sequence spans the Maastrichtian to Lutetian ages.
-
-## Stratigraphy & Depositional Environment
-The sedimentary series consists of concordant, slightly undulated strata deposited in a quiet, low-energy marine environment. The main phosphate layers defined in the mining stratigraphy include:
-* **Upper sequence**: SB, SA1, SA2, SA3, DSP, C0, C1, C2, C3, C4
-* **Lower sequence**: C5 (subdivided into Upper and Lower C5) and C6
-The upper levels (SB to C4) are completely eroded in the northwestern portion of the area.
-
-## Mineralogy & Paleontological Content
-Scanning Electron Microscopy (SEM) analyses show that the phosphate ore contains:
-* **Primary Phosphate Minerals**: Apatite, carbonate fluorapatite (francolite), and hydroxyapatite.
-* **Gangue Minerals**: Calcite, dolomite, quartz, iron hydroxides, and various clay minerals.
-* **Fossils**: The layers are highly fossiliferous, characterized by abundant vertebrate bone debris and shark teeth, including:
-  * *Odonlaspis tingilana*
-  * *Cretolamna maroccana*
-  * *Squalicorax pristodontus*
-  * *Eremiasaurus heterodontus*
-
-## Structural Features & Reserve Estimates
-* **Structure**: The layers exhibit a gentle dip to the south with a central flexure.
-* **Local Reserve Calculations**: An early 2017 study estimated localized reserves for this South sector at **over 328 million tons**, using GIS and GDM software database mapping.
-
-> [!WARNING]
-> **Data Discrepancy (Thesis vs. Historical Stage Report)**:
-> The canonical thesis manuscript [[Thesis Manuscript-Abdelhak EL MANSOUR 2026.docx|Thesis Manuscript (2026)]] does not isolate or report the 328 Mt reserve figure for the "South Mine" segment. The thesis instead details Morocco's national reserves (~50 billion tonnes / 70% of global reserves) and describes the broader open-pit mine (covering 36 km²). The 328 Mt figure is preserved here strictly as historical context from the 2017 report. See [[04_Archives/D-Drive/Data Discrepancy Log|Data Discrepancy Log]] for details.
-
-## Source Reference
-* Pre-PhD document: [étude géominiére par le Listing case de la mine Sud de Benguérir Version Final.docx](file:///D:/Rapport,%20PFE%20et%20presentation/%C3%A9tude%20g%C3%A9omini%C3%A8re%20par%20le%20Listing%20case%20de%20la%20mine%20Sud%20de%20Bengu%C3%A9rir%20Version%20Final.docx)
-
----
-
-## Related Notes
-* [[Ganntour Basin Phosphatogenesis]]
-* [[Listing Case Reserve Estimation]]
-* [[04_Knowledge Base/wiki/concepts/Gantour Basin and Benguerir Mine Geological Setting|Gantour Basin and Benguerir Mine Geological Setting]]
-* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/Tiouit Gold Deposit.md
-
----
-tags:
-created: '2026-06-23'
-summary: "Overview of the Tiouit gold deposit in the Jbel Saghro massif, Anti-Atlas, Morocco, associated with Proterozoic granodioritic plutonism."
----
-
-
-# Tiouit Gold Deposit
-
-The **Tiouit Gold Deposit** is a gold-copper-silver deposit situated on the southern slope of the northeastern side of the Jbel Saghro massif (Anti-Atlas oriental, Morocco). It is located approximately 35 km southeast of Boumalne Dades and 150 km east-northeast of Ouarzazate. 
-
-Tiouit is historically significant as one of the few Moroccan mines where gold has been the primary commodity produced, with copper and silver as secondary products.
-
-## Geological Setting
-* **Host Rock**: The ore is hosted in an intrusive Proterozoic II (PII) superior pluton, which is primarily granodioritic in composition with quartz monzodiorite border facies. This pluton intrudes a metavolcanosedimentary series.
-* **Structural Control**: The mineralized bodies occur as subhorizontal, lenticular veins within a mylonitized shear zone.
-* **Tectonic Context**: Geochemical analysis indicates the host granodiorite has a calc-alkaline affinity, forming part of a volcanic arc associated with Proterozoic subduction.
-
-## Mineralization Styles & Alteration
-* **Morphology**: Mineralization occurs in various forms: stockworks, veins within quartz veins, lenticular sulphide bands, and disseminations.
-* **Ore Mineralogy**: Sulfide minerals include pyrite and chalcopyrite. Electrum (gold-silver alloy) is microscopically observed in association with chalcopyrite, often enclosed within hematite. Chalcopyrite also occurs as inclusions in sphalerite.
-* **Hydrothermal Alteration**: The ore zones are characterized by prominent alteration halos comprising:
-  * Chlorite zones
-  * Hematite zones
-  * Mixed chlorite-hematite zones
-* **Formation Conditions**: Fluid inclusion studies indicate the mineralizing fluids deposited ore at temperatures ranging from **150°C to 300°C**.
-
-## Source Reference
-* Pre-PhD document: [Tiouit 2016.docx](file:///D:/Rapport,%20PFE%20et%20presentation/TIOUIT%20SUJET/Tiouit%202016.docx) (referencing earlier work by A. Al Ansari, 1997).
-
----
-
-## Related Notes
-* [[Tiouit Hydrothermal Alteration]]
-* [[Anti-Atlas Pluton Geochemical Classification]]
-* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/Touroug Baryte Deposit.md
-
----
-tags:
-created: '2026-06-23'
-summary: "Overview of the Touroug baryte deposit in the eastern Anti-Atlas, Morocco, detailing its stratigraphy, vein morphology, and Triassic extensional origin."
----
-
-
-# Touroug Baryte Deposit
-
-The **Touroug Baryte Deposit** is one of the most significant baryte ($\text{BaSO}_4$) mining districts in the eastern Anti-Atlas of Morocco (Tafilalet-Ougnat domain). It is exploited by the MNFGROUPE.
-
-## Geological & Stratigraphic Setting
-The baryte mineralization is hosted in two primary stratigraphic units:
-1. **Socle (Basement)**: Rhyolitic volcanic rocks belonging to the upper Neoproterozoic (PIII) sequence.
-2. **Couverture (Cover)**: Lower Cambrian terminal sandstones (grès terminaux).
-
-## Mineralization Style
-* **Vein Morphology**: The ore bodies correspond to extensive veins (filons) of hydrothermal origin.
-* **Ore Textures**: Massive, banded (rubanées), and brecciated (bréchiques) textures are common, indicating episodic fluid pressure and opening events.
-* **Tectonic Trigger**: Vein opening and mineralization occurred during a major **Triassic extensional phase** related to the opening of the Central Atlantic.
-
-## Fluid Ingress & Deposition
-* Mineralization is attributed to a mixture of deep, warm, barium-rich hydrothermal fluids rising through structural conduits and cool, sulfate-rich superficial waters at low temperatures.
-
-## Source Reference
-* Pre-PhD document: [Barytine de TOUROUG.DOCX](file:///D:/Rapport,%20PFE%20et%20presentation/Barytine%20de%20TOUROUG.DOCX)
-
----
-
-## Related Notes
-* [[Triassic Extensional Vein Formation]]
-* [[04_Archives/D-Drive/D-Drive — Rapport-PFE|D-Drive — Rapport PFE et Presentation Index]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/entities/X'Pert HighScore Plus.md
-
----
-tags:
-date: 2026-06-13
-summary: "A software application developed by PANalytical used for mineral phase identification, Rietveld refinement, and crystallographic analysis of XRD data."
-aliases:
----
-
-
-# X'Pert HighScore Plus
-
-## Definition
-**X'Pert HighScore Plus** (developed by PANalytical, now Malvern Panalytical) is a standard desktop application used for analyzing X-ray powder diffraction (XRD) patterns. It integrates phase identification (search/match), profile fitting, pattern treatment, and advanced crystallographic analysis—including quantitative phase analysis using the Rietveld refinement method.
-
-## Key Capabilities & Workflow
-
-```mermaid
-graph TD
-    A["Raw Diffractogram (.raw / .xy / .xrdml)"] --> B["Pattern Treatment: Background & Peak Search"]
-    B --> C["Search/Match Phase Identification"]
-    C -->|JCPDS PDF-2 Database| D["Candidate Phase Selection (Calcite, Quartz, Apatite)"]
-    D --> E["Rietveld Refinement & Profile Matching"]
-    E --> F["Quantitative Analysis (Weight %) & Unit Cell Parameters"]
-```
-
-### 1. Database Integration
-HighScore Plus relies on reference databases to match measured peaks with crystallographic standards. The software in [D:\PHD-1st\Xpert highscore\](file:///D:/PHD-1st/Xpert%20highscore/) uses the **JCPDS PDF-2 database** (Joint Committee on Powder Diffraction Standards / ICDD), containing standard powder diffraction file cards:
-*   `PDF2.DAT`: The primary JCPDS compiled binary database.
-*   `ReferenceDatabase.PDB`: Converted indexes used by the HighScore engine for fast searching and matching.
-
-### 2. Search/Match Algorithm
-Compares the $d$-spacings ($2\theta$ angles) and relative intensities of peaks in the experimental diffractogram against the reference cards in the PDF database. Candidate phases are scored based on the alignment of peak positions and matching chemistry constraints.
-
-### 3. Quantitative Rietveld Refinement
-Performs full-pattern fitting by adjusting crystallographic structures (atomic positions, unit cell dimensions, crystallite size, microstrain, thermal parameters) and instrument parameters to minimize the difference between the observed and simulated XRD patterns. It outputs the relative weight percentages ($\text{Wt}\%$) of the identified mineral phases.
-
-## Applications
-In the first year of the PhD, Abdelhak used HighScore Plus to analyze raw scans (`.raw` and `.xy` files in [RE__Analyses_DRX](file:///D:/PHD-1st/RE__Analyses_DRX/)) of waste rock samples from Panel 2 of the Benguerir mine. This analysis quantitatively verified the mineral components (e.g., Calcite, Dolomite, Palygorskite, Quartz, Fluorapatite) validating the 4-class mineralogy validation scheme of Chapter 1.
-
-## Links
-- [[04_Archives/D-Drive/D-Drive — PHD-1st]]
-- [[04_Knowledge Base/wiki/concepts/X-Ray Diffraction (XRD) in Mineralogy]]
-- [[04_Knowledge Base/wiki/concepts/Rietveld Refinement in XRD]]
-- [[04_Knowledge Base/wiki/concepts/Data Asset — PHD-1st XRD Reports]]
-- [[04_Knowledge Base/wiki/sources/NBSAIDS83_Manual]]
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Automated Mineralogy MOC.md
-
----
-tags:
-date: 2026-06-13
-summary: "Map of Content for Automated Mineralogy and XRF/Micro-XRF characterization methods."
----
-
-
-# Automated Mineralogy MOC
-
-> Map of Content for Automated Mineralogy and XRF/Micro-XRF characterization methods.
-
----
-
-## 📂 Core Concepts & Workflow
-- [[04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy|AMICS Automated Mineralogy]] — what AMICS is, modules, and data layers
-- [[04_Knowledge Base/wiki/concepts/Micro-XRF Spectroscopy|Micro-XRF Spectroscopy]] — definition, advantages, and comparison vs SEM-EDS
-- [[04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy Workflow|AMICS Automated Mineralogy Workflow]] — Matrix/Segmentation/Hyper mapping, segmentation, and matching
-- [[04_Knowledge Base/wiki/concepts/AMICS Spectrum Tree|AMICS Spectrum Tree]] — binning, filtering, and manual/automatic clustering
-- [[04_Knowledge Base/wiki/concepts/AMICS Target Mineral Quantification|AMICS Target Mineral Quantification]] — grain zonation, shape factors, and elemental deportment
-
-## 🏕️ Training Samples & Data Assets
-- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Granite|XRF Training Sample — Granite]] — block mapping, resolving perthite exsolution textures
-- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Pegmatite|XRF Training Sample — Pegmatite]] — Li pegmatite mineralogy, Li deportment, and scan speed optimization
-- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Chlorite|XRF Training Sample — Chlorite]] — Mg, Al, Si light element detection under vacuum (2 mbar)
-- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Carbonates|XRF Training Sample — Carbonates]] — calcite vs dolomite magnesium-based separation
-- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Particle Analysis|XRF Training Sample — Particle Analysis]] — eclogite granulated particle mapping, BSE background thresholding
-- [[04_Knowledge Base/wiki/concepts/Data Asset — UM6P AMICS MicroXRF Training Datasets|Data Asset — UM6P AMICS MicroXRF Training Datasets]] — inventory of .bcf/.spx/.lik files and instructions
-
-## 📈 Integration & Research Applications
-- [[04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy in Phosphate Reclamation|AMICS Automated Mineralogy in Phosphate Reclamation]] — ground-truth validation for remote sensing indices (RPI)
-- [[04_Knowledge Base/wiki/entities/Handheld XRF|Handheld XRF]] — primary thesis XRF baseline
-
-## 📄 Reference Literature
-- [[04_Knowledge Base/wiki/sources/menziesLithiumMineralCharacterisation2024|menziesLithiumMineralCharacterisation2024]] — iRIS 2024 pegmatite characterization
-- [[04_Knowledge Base/wiki/sources/sayabFinlandCobalt2024|sayabFinlandCobalt2024]] — Mineralium Deposita 2024 structural controls of cobalt mineralization
-
----
-*Related: [[Home|Mission Control]] | [[04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC|Wiki-Concept MOC]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Biodiversity MOC.md
-
----
-tags:
----
-
-
-# Biodiversity MOC
-
-> Auto-generated index for biodiversity concepts.
-
----
-
-## 📂 Core Concepts
-- [[Raunkiaer's Life Forms]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Botany MOC.md
-
----
-tags:
----
-
-
-# Botany MOC
-
-> Auto-generated index for botany concepts.
-
----
-
-## 📂 Core Concepts
-- [[Raunkiaer's Life Forms]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Code-Pattern MOC.md
-
----
-tags:
----
-
-
-# Code-Pattern MOC
-
-> Auto-generated index for code-pattern concepts.
-
----
-
-## 📂 Core Concepts
-- [[Code — Hamza Collaboration Biodiversity Plotting]] — Initial concept.
-- [[Code — R Script — Powder XRD Phase Quantification (powdR)]] — R script for automated mineral phase fitting via XRD
-- [[Code — R Script — Pierre Gy Sampling Error Nomogram]] — R script calculating FSE and plotting nomograms
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Data-Asset MOC.md
-
----
-tags:
----
-
-
-# Data-Asset MOC
-
-> Auto-generated index for data-asset concepts.
-
----
-
-## 📂 Core Concepts
-- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Initial concept.
-- [[Data Asset — DESKTOP-files PCA Reflectance]] — Pixel spectral reflectance values used for PCA validation
-- [[Data Asset — Zone 2 Soil pH and Electrical Conductivity]] — Laboratory measurements of soil pH and EC for Zone 2 samples
-- [[Data Asset — XRD Mineralogy Analysis of Sample Z2-40]] — Dolomite, Fluorapatite, and Quartz XRD ratios
-- [[Data Asset — AgBS Learning by Doing Cereal and Wheat Dataset]] — Agricultural trade statistics and wheat prices
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Geology MOC.md
-
----
-tags:
----
-
-
-# Geology MOC
-
-> Auto-generated index for geology concepts.
-
----
-
-## 📂 Core Concepts
-- [[Phosphate Geology and Stratigraphy MOC]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Gis MOC.md
-
----
-tags:
----
-
-
-# Gis MOC
-
-> Auto-generated index for gis concepts.
-
----
-
-## 📂 Core Concepts
-- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Hyperspectral MOC.md
-
----
-tags:
----
-
-
-# Hyperspectral MOC
-
-> Auto-generated index for hyperspectral concepts.
-
----
-
-## 📂 Core Concepts
-- [[Synthetic Minority Over-sampling Technique (SMOTE)]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Hyperspectral Remote Sensing MOC.md
-
----
-tags:
-date: 2026-06-13
-summary: "Map of Content for Hyperspectral Remote Sensing, Satellite Missions, and Machine Learning Spectral Unmixing."
----
-
-
-# Hyperspectral Remote Sensing MOC
-
-> Map of Content for Hyperspectral Remote Sensing, Satellite Missions, and Machine Learning Spectral Unmixing.
-
----
-
-## 🛰️ Spaceborne & Airborne Missions
-- [[04_Knowledge Base/wiki/entities/PRISMA Satellite|PRISMA Satellite]] — Italian Space Agency hyperspectral mission (30m HSI, 5m PAN)
-- [[04_Knowledge Base/wiki/entities/EnMAP Satellite|EnMAP Satellite]] — German spaceborne hyperspectral mission
-- [[04_Knowledge Base/wiki/concepts/Sentinel-2 Satellite|Sentinel-2 Satellite]] — Multispectral ESA mission used for regional vegetation baseline
-
-## 🗃️ Datasets & Data Assets
-- [[04_Knowledge Base/wiki/concepts/Data Asset — PRISMA Khouribga Satellite Scenes|Data Asset — PRISMA Khouribga Satellite Scenes]] — L1/L2D PRISMA scenes over Khouribga for transfer studies
-- [[04_Knowledge Base/wiki/concepts/Data Asset — OCP Institutional Documents|Data Asset — OCP Institutional Documents]] — OCP progressive reclamation reports and operations data
-- [[04_Knowledge Base/wiki/concepts/Data Asset — Shepelife Lithology Datasets|Data Asset — Shepelife Lithology Datasets]] — CSV and GeoJSON dataset inventory for the Shepelife mapping prototype
-
-## 🧠 Core Spectral Concepts & Classifiers
-- [[04_Knowledge Base/wiki/concepts/Hyperspectral Imaging|Hyperspectral Imaging]] — Core definition and scale features (lab, UAV, satellite)
-- [[04_Knowledge Base/wiki/concepts/Spectral Analysis|Spectral Analysis]] — Spectral feature extraction, continuum removal, derivatives
-- [[04_Knowledge Base/wiki/concepts/Spectral Unmixing VCA-FCLS|Spectral Unmixing VCA-FCLS]] — Sub-pixel abundance estimation (VCA + FCLS algorithms)
-- [[04_Knowledge Base/wiki/concepts/Machine Learning for Hyperspectral|Machine Learning for Hyperspectral]] — Support Vector Machines, Random Forests, and CNN architectures
-- [[04_Knowledge Base/wiki/concepts/Spatially Constrained Cross-Validation|Spatially Constrained Cross-Validation]] — Block-CV and spatial validation methods to resolve autocorrelation
-- [[04_Knowledge Base/wiki/concepts/Reclamation Progress Index|Reclamation Progress Index]] — Formulation of indices to monitor vegetation recovery on waste rock
-
-## 🧪 Project Prototypes & Case Studies
-- [[04_Knowledge Base/wiki/concepts/Project Overview — Shepelife Lithology Mapping|Project Overview — Shepelife Lithology Mapping]] — Shepelife regional lithological ML mapping overview
-- [[04_Knowledge Base/wiki/concepts/Research Note — Shepelife Classification Accuracy Analysis|Research Note — Shepelife Classification Accuracy Analysis]] — Analysis of low accuracy metrics (15-27%) and scale mismatches
-- [[04_Knowledge Base/wiki/concepts/Early Draft — Hyperspectral Characterization of Phosphatic Waste Rocks 2022|Early Draft — Hyperspectral Characterization of Phosphatic Waste Rocks 2022]] — Terminology evolution and early HSI paper design from 2022
-
-
-## 📄 Key Reference Literature
-- [[04_Knowledge Base/wiki/sources/Shippert2003Introduction|Shippert2003Introduction]] — Foundational tutorial on hyperspectral image analysis workflows
-- [[04_Knowledge Base/wiki/sources/Guha2019Reflectance|Guha2019Reflectance]] — ASTER multispectral mapping of sedimentary rock-phosphate (Aravalli, India)
-- [[04_Knowledge Base/wiki/sources/Hernandez2013Spectral|Hernandez2013Spectral]] — VNIR-SWIR-TIR diffuse reflectance spectroscopy of igneous phosphates (Brazil)
-- [[04_Knowledge Base/wiki/sources/Heincke2019Developing|Heincke2019Developing]] — Drone-based multi-sensor geoscientific surveying (MULSEDRO project)
-- [[04_Knowledge Base/wiki/sources/McHugh2001Simplified|McHugh2001Simplified]] — Tripod-mounted LCTF hyperspectral camera for mine slope geologic mapping
-- [[04_Knowledge Base/wiki/sources/Ewing2020Utilizing|Ewing2020Utilizing]] — Correlation of soil grain-size (gradation curves) to spectral scattering properties
-- [[04_Knowledge Base/wiki/sources/Forkuor2017High|Forkuor2017High]] — Comparing Random Forest, SVM, SGB, and MLR for high-resolution soil property mapping
-- [[04_Knowledge Base/wiki/sources/Wadoux2020Note|Wadoux2020Note]] — Critical critique of using black-box machine learning for pedological knowledge discovery
-- [[04_Knowledge Base/wiki/sources/Liu2018Quantitative|Liu2018Quantitative]] — Scaling soil mapping models from lab contact-probe to airborne flights
-- [[04_Knowledge Base/wiki/sources/Literature Note — Thenkabail et al. 2001|Literature Note — Thenkabail et al. 2001]] — Optimal hyperspectral narrowbands for crop/soil characterization
-- [[04_Knowledge Base/wiki/sources/Literature Note — Rasti et al. 2020|Literature Note — Rasti et al. 2020]] — Feature extraction and dimensionality reduction review
-- [[04_Knowledge Base/wiki/sources/Literature Note — Brossard et al. 2016|Literature Note — Brossard et al. 2016]] — Hyperspectral mapping for industrial and mining minerals (French)
-- [[04_Knowledge Base/wiki/sources/Literature Note — Casa et al. 2020|Literature Note — Casa et al. 2020]] — PRISMA satellite topsoil property estimation (EGU 2020)
-
----
-*Related: [[Home|Mission Control]] | [[04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC|Wiki-Concept MOC]] | [[04_Knowledge Base/wiki/MOCs/Automated Mineralogy MOC|Automated Mineralogy MOC]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Machine-Learning MOC.md
-
----
-tags:
----
-
-
-# Machine-Learning MOC
-
-> Auto-generated index for machine-learning concepts.
-
----
-
-## 📂 Core Concepts
-- [[Synthetic Minority Over-sampling Technique (SMOTE)]] — Added automatically.
-- [[Minimum Distance Classifier]] — Added automatically.
-- [[Ensemble Voting Classifier]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Mineralogy MOC.md
-
----
-tags:
----
-
-
-# Mineralogy MOC
-
-> Auto-generated index for mineralogy concepts.
-
----
-
-## 📂 Core Concepts
-- [[X-Ray Diffraction (XRD) in Mineralogy]] — Added automatically.
-- [[X'Pert HighScore Plus]] — Added automatically.
-- [[Rietveld Refinement in XRD]] — Added automatically.
-- [[Phosphate Mineral Validation Scheme]] — Added automatically.
-- [[Data Asset — PHD-1st XRD Reports]] — Initial concept.
-- [[Pierre Gy's Theory of Sampling]] — Core sampling representativeness theory
-- [[Fundamental Sampling Error]] — Unavoidable physical sampling error calculation
-- [[Powder XRD Quantitative Phase Analysis]] — Quantitative mineralogy methods
-- [[Code — R Script — Powder XRD Phase Quantification (powdR)]] — powdR R implementation
-- [[Code — R Script — Pierre Gy Sampling Error Nomogram]] — Sampling error R script and nomogram
-- [[Fluorapatite Reference Diffraction Pattern 96-901-0506]] — Peak and d-spacing reference for validation
-- [[Data Asset — XRD Mineralogy Analysis of Sample Z2-40]] — Quantitative phase analysis of dolomite-rich waste rocks
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Pre-PhD Geological Studies MOC.md
-
----
-tags:
----
-
-
-# Pre-PhD Geological Studies MOC
-
-> Index of concepts, studies, and field sites from pre-PhD academic archives (2019-2020).
-
----
-
-## 📂 Core Concepts & Deposits
-- [[Jbel N'Zourk Copper Deposit]]
-- [[Tiouit Gold Deposit]]
-- [[Touroug Baryte Deposit]]
-- [[South Benguerir Phosphate Deposit]]
-- [[Beni Bousera Metapelites]]
-
-## 🛠️ Geological Methodologies
-- [[Electrical Resistivity Tomography (ERT) for Aquifer Studies]]
-- [[Listing Case Reserve Estimation]]
-- [[Anti-Atlas Pluton Geochemical Classification]]
-- [[Microscopic Petrography of Copper Stockworks]]
-
-## 📖 Mineralization & Alteration Processes
-- [[Adoudounian Copper Mineralization]]
-- [[Tiouit Hydrothermal Alteration]]
-- [[Triassic Extensional Vein Formation]]
-- [[Ganntour Basin Phosphatogenesis]]
-- [[Tadla Plain Geophysics]]
-
----
-*Related: [[Home|Mission Control]], [[Geology MOC]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Reclamation MOC.md
-
----
-tags:
----
-
-
-# Reclamation MOC
-
-> Auto-generated index for reclamation concepts.
-
----
-
-## 📂 Core Concepts
-- [[Raunkiaer's Life Forms]] — Added automatically.
-- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Added automatically.
-- [[Code — Hamza Collaboration Biodiversity Plotting]] — Initial concept.
-- [[Ecological Restoration Terminology]] — Technical distinction of remediation, reclamation, rehabilitation, and restoration
-- [[Uddin2012Effect]] — Literature note on soil amendments and corn P phytoavailability
-- [[Kashem2004Phosphorus]] — Literature note on soil P sequential extraction and fractionation
-- [[Requejo2014Organic]] — Literature note on long-term organic P pools and soil enzyme activity
-- [[04_Knowledge Base/wiki/sources/Literature Note — Johansen et al. 2018|Literature Note — Johansen et al. 2018]] — UAV mine rehabilitation performance assessment
-- [[04_Knowledge Base/wiki/sources/Literature Note — Stenberg et al. 2010|Literature Note — Stenberg et al. 2010]] — Soil spectroscopy for monitoring soil properties
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Remote-Sensing MOC.md
-
----
-tags:
----
-
-
-# Remote-Sensing MOC
-
-> Auto-generated index for remote-sensing concepts.
-
----
-
-## 📂 Core Concepts
-- [[X'Pert HighScore Plus]] — Added automatically.
-- [[Phosphate Mineral Validation Scheme]] — Added automatically.
-- [[Minimum Distance Classifier]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Visualization MOC.md
-
----
-tags:
----
-
-
-# Visualization MOC
-
-> Auto-generated index for visualization concepts.
-
----
-
-## 📂 Core Concepts
-- [[Code — Hamza Collaboration Biodiversity Plotting]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Waste-Rock MOC.md
-
----
-tags:
----
-
-
-# Waste-Rock MOC
-
-> Auto-generated index for waste-rock concepts.
-
----
-
-## 📂 Core Concepts
-- [[X-Ray Diffraction (XRD) in Mineralogy]] — Added automatically.
-- [[Phosphate Waste Rock Piles Sampling Strategy]] — Added automatically.
-- [[Phosphate Mineral Validation Scheme]] — Initial concept.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
-## 📄 File: 04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC.md
-
----
-tags:
----
-
-
-# Wiki-Concept MOC
-
-> Auto-generated index for wiki-concept concepts.
-
----
-
-## 📂 Core Concepts
-- [[Triassic Extensional Vein Formation]] — Added automatically.
-- [[Touroug Baryte Deposit]] — Added automatically.
-- [[Tiouit Hydrothermal Alteration]] — Added automatically.
-- [[Tiouit Gold Deposit]] — Added automatically.
-- [[Tadla Plain Geophysics]] — Added automatically.
-- [[South Benguerir Phosphate Deposit]] — Added automatically.
-- [[Microscopic Petrography of Copper Stockworks]] — Added automatically.
-- [[Listing Case Reserve Estimation]] — Added automatically.
-- [[Jbel N'Zourk Copper Deposit]] — Added automatically.
-- [[Ganntour Basin Phosphatogenesis]] — Added automatically.
-- [[Electrical Resistivity Tomography (ERT) for Aquifer Studies]] — Added automatically.
-- [[Beni Bousera Metapelites]] — Added automatically.
-- [[Anti-Atlas Pluton Geochemical Classification]] — Added automatically.
-- [[Adoudounian Copper Mineralization]] — Added automatically.
-- [[XRD and Petrographic Validation of Classification Labels]] — Added automatically.
-- [[SWIR-HHXRF Spectral-Elemental Validation Criteria]] — Added automatically.
-- [[Stratigraphy of the Gantour Basin and Benguerir Mine]] — Added automatically.
-- [[Spatially Constrained Cross-Validation in Chapter 2]] — Added automatically.
-- [[Spatial Uncertainty & Posterior Probability Score Mapping]] — Added automatically.
-- [[PRISMA Spatial Redundancy Filtering]] — Added automatically.
-- [[PRISMA Lithological Mapping Performance Metrics]] — Added automatically.
-- [[PRISMA Image Preprocessing & Spectral Optimization]] — Added automatically.
-- [[PRISMA Band Quality Map — Benguerir Acquisition]] — Added automatically.
-- [[PRISMA Bad Band Removal — Multi-Criterion Method]] — Added automatically.
-- [[Phosphatogenesis and Phosphate Deposit Formation]] — Added automatically.
-- [[Phosphate Mineralization Types and Lithological Components]] — Added automatically.
-- [[Muglight Replicate-Stability Gate]] — Added automatically.
-- [[Maastrichtian-Eocene Phosphatic Sequences]] — Added automatically.
-- [[Lithological Classifier Configurations & Baseline Models]] — Added automatically.
-- [[Linear Spectral Unmixing (NNLS) in Chapter 1]] — Added automatically.
-- [[Integrated Sample-Level Mineralogical-Geochemical Profiles]] — Added automatically.
-- [[HHXRF Major-Oxide Concentration Ranges]] — Added automatically.
-- [[HHXRF Instrument Parameters & QA-QC]] — Added automatically.
-- [[Geochemical Summary Statistics by Lithological Class]] — Added automatically.
-- [[Gantour Basin and Benguerir Mine Geological Setting]] — Added automatically.
-- [[Feature Selection & Validation Ablation Studies]] — Added automatically.
-- [[ECOSTRESS Spectral Library]] — Added automatically.
-- [[ECOSTRESS Library File Structure and Naming]] — Added automatically.
-- [[ECOSTRESS Application in Thesis Chapter 1]] — Added automatically.
-- [[Data Asset — Chapter 2 Supplementary Materials]] — Added automatically.
-- [[Data Asset — Chapter 1 Supplementary Tables]] — Added automatically.
-- [[Chapter 1 Cohort Spectral Similarity Metrics]] — Added automatically.
-- [[Benguerir Site-Scale Oxide & Mineral Dominance Mapping]] — Added automatically.
-- [[Atmospheric Absorption Windows in PRISMA]] — Added automatically.
-- [[ANOVA Wavelength Ranking & Selection Stability]] — Added automatically.
-- [[AMICS Automated Mineralogy]] — Added automatically.
-- [[AMICS Automated Mineralogy Workflow]] — Added automatically.
-- [[AMICS Automated Mineralogy in Phosphate Reclamation]] — Added automatically.
-- [[AMICS Spectrum Tree]] — Added automatically.
-- [[AMICS Target Mineral Quantification]] — Added automatically.
-- [[Code — Hamza Collaboration Biodiversity Plotting]] — Added automatically.
-- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Added automatically.
-- [[Data Asset — PHD-1st XRD Reports]] — Added automatically.
-- [[Data Asset — UM6P AMICS MicroXRF Training Datasets]] — Added automatically.
-- [[EnMAP Satellite]] — Initial concept.
-- [[Ensemble Voting Classifier]] — Added automatically.
-- [[Handheld XRF]] — Added automatically.
-- [[Hyperspectral Imaging]] — Added automatically.
-- [[Machine Learning for Hyperspectral]] — Added automatically.
-- [[Micro-XRF Spectroscopy]] — Added automatically.
-- [[Minimum Distance Classifier]] — Added automatically.
-- [[Mineral Assemblages]] — Added automatically.
-- [[Phosphate Mine Waste]] — Added automatically.
-- [[Phosphate Mineral Validation Scheme]] — Added automatically.
-- [[Phosphate Waste Rock Piles Sampling Strategy]] — Added automatically.
-- [[PRISMA Satellite]] — Added automatically.
-- [[Raunkiaer's Life Forms]] — Added automatically.
-- [[Reclamation Monitoring]] — Added automatically.
-- [[Reclamation Progress Index]] — Added automatically.
-- [[Rietveld Refinement in XRD]] — Added automatically.
-- [[Shannon Entropy Uncertainty]] — Added automatically.
-- [[Spatially Constrained Cross-Validation]] — Added automatically.
-- [[Synthetic Minority Over-sampling Technique (SMOTE)]] — Added automatically.
-- [[Spectral Analysis]] — Added automatically.
-- [[Spectral Library Matching]] — Added automatically.
-- [[Spectral Unmixing VCA-FCLS]] — Added automatically.
-- [[VNIR-SWIR Spectroscopy]] — Added automatically.
-- [[Waste Rock Characterization]] — Added automatically.
-- [[X'Pert HighScore Plus]] — Added automatically.
-- [[X-Ray Diffraction (XRD) in Mineralogy]] — Added automatically.
-- [[XRF Training Sample — Carbonates]] — Added automatically.
-- [[XRF Training Sample — Chlorite]] — Added automatically.
-- [[XRF Training Sample — Granite]] — Added automatically.
-- [[XRF Training Sample — Particle Analysis]] — Added automatically.
-- [[XRF Training Sample — Pegmatite]] — Added automatically.
-
----
-*Related: [[Home|Mission Control]]*
-
-
-
-
 ## 📄 File: 04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy Workflow.md
 
 ---
@@ -12647,7 +12110,7 @@ Limitation: point/bulk, destructive prep, lab-only, weak on trace phases (<2–5
 ### XRF — elemental constraint, not species ID
 Gives bulk chemistry (Si, Al, Fe, Mg, K, Ca), not mineral species. High K+Al narrows toward illite/muscovite; high Mg+Fe narrows toward chlorite/smectite — but different minerals can share similar bulk chemistry. Functions as an independent geochemical cross-check on XRD or spectral unmixing results, not a standalone identifier — this is exactly how [[Phosphate Mineral Validation Scheme]] uses HHXRF in Chapter 1.
 
-### VNIR-SWIR spectroscopy — vibrational absorption features
+### [[VNIR-SWIR Spectroscopy]] — vibrational absorption features
 Diagnostic mechanism is molecular vibration (OH, Al-OH, Mg-OH combination/overtone bands), not crystal lattice — see [[VNIR-SWIR Spectroscopy]] for the full physical basis. Key clay-diagnostic regions:
 - ~1400 nm: OH overtone (broad, most clays)
 - ~1900 nm: H₂O combination (interlayer/adsorbed water — helps separate hydrated smectites)
@@ -12655,7 +12118,7 @@ Diagnostic mechanism is molecular vibration (OH, Al-OH, Mg-OH combination/overto
 - ~2250–2350 nm: Mg-OH/Fe-OH (chlorite ~2250 & 2350 nm; smectite ~2300 nm; carbonate ~2320–2340 nm is a common confuser here)
 Method: continuum removal + band depth/position/asymmetry analysis, matched against reference libraries (USGS splib, ECOSTRESS) via [[Spectral Library Matching]]. Sensitive to particle size, moisture, and — critically for waste-rock/soil settings — feature dilution when clay is a minor component of a mixed matrix.
 
-### Hyperspectral imaging — spatial mapping + unmixing
+### [[Hyperspectral Imaging]] — spatial mapping + unmixing
 Same physical basis as point spectroscopy, plus the spatial dimension and the unmixing problem: each pixel is a mixture of multiple minerals + soil + vegetation + shade (VCA-FCLS / NNLS, see [[Spectral Unmixing VCA-FCLS]]). Confidence depends heavily on spectral resolution — EnMAP's ~6.5 nm SWIR bands resolve the kaolinite doublet; PRISMA's coarser SWIR often cannot. ML classifiers (RF, Extra Trees, CNN) trained on band-depth inputs generally outperform simple SAM matching for multi-class discrimination when ground-truthed against XRD/XRF.
 
 ```mermaid
@@ -12673,7 +12136,7 @@ graph LR
 | XRD | Definitive species ID, swelling vs non-swelling clays | Bulk/point only, lab-bound, poor on trace phases |
 | XRF | Fast elemental screening, cross-validation | Cannot resolve mineral species from chemistry alone |
 | Point spectroscopy | Fast, non-destructive, field-usable | Ambiguous under mineral mixing, particle-size/moisture effects |
-| Hyperspectral imaging | Spatial mapping, scalable, remote | Needs strong SWIR resolution + ground truth; unmixing errors compound |
+| [[Hyperspectral Imaging]] | Spatial mapping, scalable, remote | Needs strong SWIR resolution + ground truth; unmixing errors compound |
 
 Applied directly in Abdelhak's thesis pipeline: [[VNIR-SWIR Spectroscopy]] + HHXRF for field screening (Ch.1), PRISMA hyperspectral classification (Ch.2), EnMAP unmixing (Ch.3) — all cross-validated against XRD per [[XRD and Petrographic Validation of Classification Labels]].
 
@@ -12704,7 +12167,7 @@ aliases:
 # Clay Minerals as Paleoclimate Proxies
 
 ## Definition
-Clay mineral assemblages in sediments and sedimentary rocks form a semi-quantitative record of the chemical weathering intensity operating in a source area at the time of deposition. Because weathering intensity tracks temperature and rainfall (more heat + moisture → deeper chemical breakdown of parent rock), the ratio of chemically mature clays (e.g. kaolinite) to chemically immature clays (e.g. illite, chlorite) in a stratigraphic sequence is used as an indirect proxy for past climate — most commonly humidity/aridity and, over deep time, greenhouse-to-icehouse transitions. This is distinct from [[Clay Mineral Identification — XRD-XRF vs Spectroscopy|how clay species are identified analytically]]; this note is about what the resulting assemblage means climatically once identified.
+Clay [[Mineral Assemblages]] in sediments and sedimentary rocks form a semi-quantitative record of the chemical weathering intensity operating in a source area at the time of deposition. Because weathering intensity tracks temperature and rainfall (more heat + moisture → deeper chemical breakdown of parent rock), the ratio of chemically mature clays (e.g. kaolinite) to chemically immature clays (e.g. illite, chlorite) in a stratigraphic sequence is used as an indirect proxy for past climate — most commonly humidity/aridity and, over deep time, greenhouse-to-icehouse transitions. This is distinct from [[Clay Mineral Identification — XRD-XRF vs Spectroscopy|how clay species are identified analytically]]; this note is about what the resulting assemblage means climatically once identified.
 
 ## How It Works
 
@@ -12735,7 +12198,7 @@ Pedogenic clays formed in place in a soil profile carry a more direct climate si
 - **Loess–paleosol sequences** — clay mineral transformation within paleosols is used as a proxy for the intensity of interglacial vs. glacial pedogenesis.
 - **Deep-time greenhouse–icehouse transitions** — kaolinite-rich intervals mark hothouse climate episodes; a shift toward illite/chlorite dominance marks cooling (e.g. across the Eocene–Oligocene transition).
 - **Hyperthermal events** — kaolinite abundance spikes are documented across the Paleocene–Eocene Thermal Maximum (PETM) in multiple basins, interpreted as a signature of transiently intensified continental weathering under rapid warming.
-- **Relevance to Abdelhak's thesis context:** the same mineral species (kaolinite, illite, smectite, chlorite) that this note treats as climate proxies are the ones being mapped via [[VNIR-SWIR Spectroscopy]] and [[Hyperspectral Imaging]] at Benguerir — the thesis focuses on present-day waste-rock characterization and reclamation monitoring, not paleoclimate reconstruction, but the diagnostic SWIR bands and XRD treatment behavior are identical in both applications; see [[Clay Mineral Identification — XRD-XRF vs Spectroscopy]] for the shared identification methods.
+- **Relevance to Abdelhak's thesis context:** the same mineral species (kaolinite, illite, smectite, chlorite) that this note treats as climate proxies are the ones being mapped via [[VNIR-SWIR Spectroscopy]] and [[Hyperspectral Imaging]] at Benguerir — the thesis focuses on present-day waste-rock characterization and [[Reclamation Monitoring]], not paleoclimate reconstruction, but the diagnostic SWIR bands and XRD treatment behavior are identical in both applications; see [[Clay Mineral Identification — XRD-XRF vs Spectroscopy]] for the shared identification methods.
 
 ## Links
 - [[Clay Mineral Identification — XRD-XRF vs Spectroscopy]]
@@ -19331,5 +18794,624 @@ The closure plan includes a comprehensive **Risk Assessment Matrix** targeting p
 - [[04_Knowledge Base/wiki/concepts/mine-rehabilitation-success-criteria|Mine Rehabilitation Success Criteria (LPSDP)]]
 - [[04_Knowledge Base/wiki/concepts/Phosphate Hill Mine Waste Rock Rehabilitation|Phosphate Hill Mine Waste Rock Rehabilitation]]
 - [[04_Knowledge Base/wiki/concepts/Mine Rehabilitation and Reclamation MOC|Mine Rehabilitation and Reclamation MOC]]
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Automated Mineralogy MOC.md
+
+---
+tags:
+date: 2026-06-13
+summary: "Map of Content for Automated Mineralogy and XRF/Micro-XRF characterization methods."
+---
+
+
+# Automated Mineralogy MOC
+
+> Map of Content for Automated Mineralogy and XRF/Micro-XRF characterization methods.
+
+---
+
+## 📂 Core Concepts & Workflow
+- [[04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy|AMICS Automated Mineralogy]] — what AMICS is, modules, and data layers
+- [[04_Knowledge Base/wiki/concepts/Micro-XRF Spectroscopy|Micro-XRF Spectroscopy]] — definition, advantages, and comparison vs SEM-EDS
+- [[04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy Workflow|AMICS Automated Mineralogy Workflow]] — Matrix/Segmentation/Hyper mapping, segmentation, and matching
+- [[04_Knowledge Base/wiki/concepts/AMICS Spectrum Tree|AMICS Spectrum Tree]] — binning, filtering, and manual/automatic clustering
+- [[04_Knowledge Base/wiki/concepts/AMICS Target Mineral Quantification|AMICS Target Mineral Quantification]] — grain zonation, shape factors, and elemental deportment
+
+## 🏕️ Training Samples & Data Assets
+- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Granite|XRF Training Sample — Granite]] — block mapping, resolving perthite exsolution textures
+- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Pegmatite|XRF Training Sample — Pegmatite]] — Li pegmatite mineralogy, Li deportment, and scan speed optimization
+- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Chlorite|XRF Training Sample — Chlorite]] — Mg, Al, Si light element detection under vacuum (2 mbar)
+- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Carbonates|XRF Training Sample — Carbonates]] — calcite vs dolomite magnesium-based separation
+- [[04_Knowledge Base/wiki/concepts/XRF Training Sample — Particle Analysis|XRF Training Sample — Particle Analysis]] — eclogite granulated particle mapping, BSE background thresholding
+- [[04_Knowledge Base/wiki/concepts/Data Asset — UM6P AMICS MicroXRF Training Datasets|Data Asset — UM6P AMICS MicroXRF Training Datasets]] — inventory of .bcf/.spx/.lik files and instructions
+
+## 📈 Integration & Research Applications
+- [[04_Knowledge Base/wiki/concepts/AMICS Automated Mineralogy in Phosphate Reclamation|AMICS Automated Mineralogy in Phosphate Reclamation]] — ground-truth validation for remote sensing indices (RPI)
+- [[04_Knowledge Base/wiki/entities/Handheld XRF|Handheld XRF]] — primary thesis XRF baseline
+
+## 📄 Reference Literature
+- [[04_Knowledge Base/wiki/sources/menziesLithiumMineralCharacterisation2024|menziesLithiumMineralCharacterisation2024]] — iRIS 2024 pegmatite characterization
+- [[04_Knowledge Base/wiki/sources/sayabFinlandCobalt2024|sayabFinlandCobalt2024]] — Mineralium Deposita 2024 structural controls of cobalt mineralization
+
+---
+*Related: [[Home|Mission Control]] | [[04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC|Wiki-Concept MOC]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Biodiversity MOC.md
+
+---
+tags:
+---
+
+
+# Biodiversity MOC
+
+> Auto-generated index for biodiversity concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Raunkiaer's Life Forms]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Botany MOC.md
+
+---
+tags:
+---
+
+
+# Botany MOC
+
+> Auto-generated index for botany concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Raunkiaer's Life Forms]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Code-Pattern MOC.md
+
+---
+tags:
+---
+
+
+# Code-Pattern MOC
+
+> Auto-generated index for code-pattern concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Code — Hamza Collaboration Biodiversity Plotting]] — Initial concept.
+- [[Code — R Script — Powder XRD Phase Quantification (powdR)]] — R script for automated mineral phase fitting via XRD
+- [[Code — R Script — Pierre Gy Sampling Error Nomogram]] — R script calculating FSE and plotting nomograms
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Data-Asset MOC.md
+
+---
+tags:
+---
+
+
+# Data-Asset MOC
+
+> Auto-generated index for data-asset concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Initial concept.
+- [[Data Asset — DESKTOP-files PCA Reflectance]] — Pixel spectral reflectance values used for PCA validation
+- [[Data Asset — Zone 2 Soil pH and Electrical Conductivity]] — Laboratory measurements of soil pH and EC for Zone 2 samples
+- [[Data Asset — XRD Mineralogy Analysis of Sample Z2-40]] — Dolomite, Fluorapatite, and Quartz XRD ratios
+- [[Data Asset — AgBS Learning by Doing Cereal and Wheat Dataset]] — Agricultural trade statistics and wheat prices
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Geology MOC.md
+
+---
+tags:
+---
+
+
+# Geology MOC
+
+> Auto-generated index for geology concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Phosphate Geology and Stratigraphy MOC]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Gis MOC.md
+
+---
+tags:
+---
+
+
+# Gis MOC
+
+> Auto-generated index for gis concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Hyperspectral MOC.md
+
+---
+tags:
+date: 2026-08-20
+---
+
+
+# Hyperspectral MOC
+
+> Auto-generated index for hyperspectral concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Clay Mineral Identification — XRD-XRF vs Spectroscopy]] — Added automatically.
+- [[Synthetic Minority Over-sampling Technique (SMOTE)]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Hyperspectral Remote Sensing MOC.md
+
+---
+tags:
+date: 2026-06-13
+summary: "Map of Content for Hyperspectral Remote Sensing, Satellite Missions, and Machine Learning Spectral Unmixing."
+---
+
+
+# Hyperspectral Remote Sensing MOC
+
+> Map of Content for Hyperspectral Remote Sensing, Satellite Missions, and Machine Learning Spectral Unmixing.
+
+---
+
+## 🛰️ Spaceborne & Airborne Missions
+- [[04_Knowledge Base/wiki/entities/PRISMA Satellite|PRISMA Satellite]] — Italian Space Agency hyperspectral mission (30m HSI, 5m PAN)
+- [[04_Knowledge Base/wiki/entities/EnMAP Satellite|EnMAP Satellite]] — German spaceborne hyperspectral mission
+- [[04_Knowledge Base/wiki/concepts/Sentinel-2 Satellite|Sentinel-2 Satellite]] — Multispectral ESA mission used for regional vegetation baseline
+
+## 🗃️ Datasets & Data Assets
+- [[04_Knowledge Base/wiki/concepts/Data Asset — PRISMA Khouribga Satellite Scenes|Data Asset — PRISMA Khouribga Satellite Scenes]] — L1/L2D PRISMA scenes over Khouribga for transfer studies
+- [[04_Knowledge Base/wiki/concepts/Data Asset — OCP Institutional Documents|Data Asset — OCP Institutional Documents]] — OCP progressive reclamation reports and operations data
+- [[04_Knowledge Base/wiki/concepts/Data Asset — Shepelife Lithology Datasets|Data Asset — Shepelife Lithology Datasets]] — CSV and GeoJSON dataset inventory for the Shepelife mapping prototype
+
+## 🧠 Core Spectral Concepts & Classifiers
+- [[04_Knowledge Base/wiki/concepts/Hyperspectral Imaging|Hyperspectral Imaging]] — Core definition and scale features (lab, UAV, satellite)
+- [[04_Knowledge Base/wiki/concepts/Spectral Analysis|Spectral Analysis]] — Spectral feature extraction, continuum removal, derivatives
+- [[04_Knowledge Base/wiki/concepts/Spectral Unmixing VCA-FCLS|Spectral Unmixing VCA-FCLS]] — Sub-pixel abundance estimation (VCA + FCLS algorithms)
+- [[04_Knowledge Base/wiki/concepts/Machine Learning for Hyperspectral|Machine Learning for Hyperspectral]] — Support Vector Machines, Random Forests, and CNN architectures
+- [[04_Knowledge Base/wiki/concepts/Spatially Constrained Cross-Validation|Spatially Constrained Cross-Validation]] — Block-CV and spatial validation methods to resolve autocorrelation
+- [[04_Knowledge Base/wiki/concepts/Reclamation Progress Index|Reclamation Progress Index]] — Formulation of indices to monitor vegetation recovery on waste rock
+
+## 🧪 Project Prototypes & Case Studies
+- [[04_Knowledge Base/wiki/concepts/Project Overview — Shepelife Lithology Mapping|Project Overview — Shepelife Lithology Mapping]] — Shepelife regional lithological ML mapping overview
+- [[04_Knowledge Base/wiki/concepts/Research Note — Shepelife Classification Accuracy Analysis|Research Note — Shepelife Classification Accuracy Analysis]] — Analysis of low accuracy metrics (15-27%) and scale mismatches
+- [[04_Knowledge Base/wiki/concepts/Early Draft — Hyperspectral Characterization of Phosphatic Waste Rocks 2022|Early Draft — Hyperspectral Characterization of Phosphatic Waste Rocks 2022]] — Terminology evolution and early HSI paper design from 2022
+
+
+## 📄 Key Reference Literature
+- [[04_Knowledge Base/wiki/sources/Shippert2003Introduction|Shippert2003Introduction]] — Foundational tutorial on hyperspectral image analysis workflows
+- [[04_Knowledge Base/wiki/sources/Guha2019Reflectance|Guha2019Reflectance]] — ASTER multispectral mapping of sedimentary rock-phosphate (Aravalli, India)
+- [[04_Knowledge Base/wiki/sources/Hernandez2013Spectral|Hernandez2013Spectral]] — VNIR-SWIR-TIR diffuse reflectance spectroscopy of igneous phosphates (Brazil)
+- [[04_Knowledge Base/wiki/sources/Heincke2019Developing|Heincke2019Developing]] — Drone-based multi-sensor geoscientific surveying (MULSEDRO project)
+- [[04_Knowledge Base/wiki/sources/McHugh2001Simplified|McHugh2001Simplified]] — Tripod-mounted LCTF hyperspectral camera for mine slope geologic mapping
+- [[04_Knowledge Base/wiki/sources/Ewing2020Utilizing|Ewing2020Utilizing]] — Correlation of soil grain-size (gradation curves) to spectral scattering properties
+- [[04_Knowledge Base/wiki/sources/Forkuor2017High|Forkuor2017High]] — Comparing Random Forest, SVM, SGB, and MLR for high-resolution soil property mapping
+- [[04_Knowledge Base/wiki/sources/Wadoux2020Note|Wadoux2020Note]] — Critical critique of using black-box machine learning for pedological knowledge discovery
+- [[04_Knowledge Base/wiki/sources/Liu2018Quantitative|Liu2018Quantitative]] — Scaling soil mapping models from lab contact-probe to airborne flights
+- [[04_Knowledge Base/wiki/sources/Literature Note — Thenkabail et al. 2001|Literature Note — Thenkabail et al. 2001]] — Optimal hyperspectral narrowbands for crop/soil characterization
+- [[04_Knowledge Base/wiki/sources/Literature Note — Rasti et al. 2020|Literature Note — Rasti et al. 2020]] — Feature extraction and dimensionality reduction review
+- [[04_Knowledge Base/wiki/sources/Literature Note — Brossard et al. 2016|Literature Note — Brossard et al. 2016]] — Hyperspectral mapping for industrial and mining minerals (French)
+- [[04_Knowledge Base/wiki/sources/Literature Note — Casa et al. 2020|Literature Note — Casa et al. 2020]] — PRISMA satellite topsoil property estimation (EGU 2020)
+
+---
+*Related: [[Home|Mission Control]] | [[04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC|Wiki-Concept MOC]] | [[04_Knowledge Base/wiki/MOCs/Automated Mineralogy MOC|Automated Mineralogy MOC]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Machine-Learning MOC.md
+
+---
+tags:
+---
+
+
+# Machine-Learning MOC
+
+> Auto-generated index for machine-learning concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Synthetic Minority Over-sampling Technique (SMOTE)]] — Added automatically.
+- [[Minimum Distance Classifier]] — Added automatically.
+- [[Ensemble Voting Classifier]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Mineralogy MOC.md
+
+---
+tags:
+date: 2026-08-20
+---
+
+
+# Mineralogy MOC
+
+> Auto-generated index for mineralogy concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Clay Minerals as Paleoclimate Proxies]] — Added automatically.
+- [[Clay Mineral Identification — XRD-XRF vs Spectroscopy]] — Added automatically.
+- [[X-Ray Diffraction (XRD) in Mineralogy]] — Added automatically.
+- [[X'Pert HighScore Plus]] — Added automatically.
+- [[Rietveld Refinement in XRD]] — Added automatically.
+- [[Phosphate Mineral Validation Scheme]] — Added automatically.
+- [[Data Asset — PHD-1st XRD Reports]] — Initial concept.
+- [[Pierre Gy's Theory of Sampling]] — Core sampling representativeness theory
+- [[Fundamental Sampling Error]] — Unavoidable physical sampling error calculation
+- [[Powder XRD Quantitative Phase Analysis]] — Quantitative mineralogy methods
+- [[Code — R Script — Powder XRD Phase Quantification (powdR)]] — powdR R implementation
+- [[Code — R Script — Pierre Gy Sampling Error Nomogram]] — Sampling error R script and nomogram
+- [[Fluorapatite Reference Diffraction Pattern 96-901-0506]] — Peak and d-spacing reference for validation
+- [[Data Asset — XRD Mineralogy Analysis of Sample Z2-40]] — Quantitative phase analysis of dolomite-rich waste rocks
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Paleoclimate MOC.md
+
+---
+tags:
+date: 2026-08-20
+---
+
+
+# Paleoclimate MOC
+
+> Auto-generated index for paleoclimate concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Clay Minerals as Paleoclimate Proxies]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Pre-PhD Geological Studies MOC.md
+
+---
+tags:
+---
+
+
+# Pre-PhD Geological Studies MOC
+
+> Index of concepts, studies, and field sites from pre-PhD academic archives (2019-2020).
+
+---
+
+## 📂 Core Concepts & Deposits
+- [[Jbel N'Zourk Copper Deposit]]
+- [[Tiouit Gold Deposit]]
+- [[Touroug Baryte Deposit]]
+- [[South Benguerir Phosphate Deposit]]
+- [[Beni Bousera Metapelites]]
+
+## 🛠️ Geological Methodologies
+- [[Electrical Resistivity Tomography (ERT) for Aquifer Studies]]
+- [[Listing Case Reserve Estimation]]
+- [[Anti-Atlas Pluton Geochemical Classification]]
+- [[Microscopic Petrography of Copper Stockworks]]
+
+## 📖 Mineralization & Alteration Processes
+- [[Adoudounian Copper Mineralization]]
+- [[Tiouit Hydrothermal Alteration]]
+- [[Triassic Extensional Vein Formation]]
+- [[Ganntour Basin Phosphatogenesis]]
+- [[Tadla Plain Geophysics]]
+
+---
+*Related: [[Home|Mission Control]], [[Geology MOC]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Reclamation MOC.md
+
+---
+tags:
+---
+
+
+# Reclamation MOC
+
+> Auto-generated index for reclamation concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Raunkiaer's Life Forms]] — Added automatically.
+- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Added automatically.
+- [[Code — Hamza Collaboration Biodiversity Plotting]] — Initial concept.
+- [[Ecological Restoration Terminology]] — Technical distinction of remediation, reclamation, rehabilitation, and restoration
+- [[Uddin2012Effect]] — Literature note on soil amendments and corn P phytoavailability
+- [[Kashem2004Phosphorus]] — Literature note on soil P sequential extraction and fractionation
+- [[Requejo2014Organic]] — Literature note on long-term organic P pools and soil enzyme activity
+- [[04_Knowledge Base/wiki/sources/Literature Note — Johansen et al. 2018|Literature Note — Johansen et al. 2018]] — UAV mine rehabilitation performance assessment
+- [[04_Knowledge Base/wiki/sources/Literature Note — Stenberg et al. 2010|Literature Note — Stenberg et al. 2010]] — Soil spectroscopy for monitoring soil properties
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Remote-Sensing MOC.md
+
+---
+tags:
+---
+
+
+# Remote-Sensing MOC
+
+> Auto-generated index for remote-sensing concepts.
+
+---
+
+## 📂 Core Concepts
+- [[X'Pert HighScore Plus]] — Added automatically.
+- [[Phosphate Mineral Validation Scheme]] — Added automatically.
+- [[Minimum Distance Classifier]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Sedimentology MOC.md
+
+---
+tags:
+date: 2026-08-20
+---
+
+
+# Sedimentology MOC
+
+> Auto-generated index for sedimentology concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Clay Minerals as Paleoclimate Proxies]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Visualization MOC.md
+
+---
+tags:
+---
+
+
+# Visualization MOC
+
+> Auto-generated index for visualization concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Code — Hamza Collaboration Biodiversity Plotting]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Waste-Rock MOC.md
+
+---
+tags:
+date: 2026-08-20
+---
+
+
+# Waste-Rock MOC
+
+> Auto-generated index for waste-rock concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Clay Mineral Identification — XRD-XRF vs Spectroscopy]] — Added automatically.
+- [[X-Ray Diffraction (XRD) in Mineralogy]] — Added automatically.
+- [[Phosphate Waste Rock Piles Sampling Strategy]] — Added automatically.
+- [[Phosphate Mineral Validation Scheme]] — Initial concept.
+
+---
+*Related: [[Home|Mission Control]]*
+
+
+
+
+## 📄 File: 04_Knowledge Base/wiki/MOCs/Wiki-Concept MOC.md
+
+---
+tags:
+---
+
+
+# Wiki-Concept MOC
+
+> Auto-generated index for wiki-concept concepts.
+
+---
+
+## 📂 Core Concepts
+- [[Triassic Extensional Vein Formation]] — Added automatically.
+- [[Touroug Baryte Deposit]] — Added automatically.
+- [[Tiouit Hydrothermal Alteration]] — Added automatically.
+- [[Tiouit Gold Deposit]] — Added automatically.
+- [[Tadla Plain Geophysics]] — Added automatically.
+- [[South Benguerir Phosphate Deposit]] — Added automatically.
+- [[Microscopic Petrography of Copper Stockworks]] — Added automatically.
+- [[Listing Case Reserve Estimation]] — Added automatically.
+- [[Jbel N'Zourk Copper Deposit]] — Added automatically.
+- [[Ganntour Basin Phosphatogenesis]] — Added automatically.
+- [[Electrical Resistivity Tomography (ERT) for Aquifer Studies]] — Added automatically.
+- [[Beni Bousera Metapelites]] — Added automatically.
+- [[Anti-Atlas Pluton Geochemical Classification]] — Added automatically.
+- [[Adoudounian Copper Mineralization]] — Added automatically.
+- [[XRD and Petrographic Validation of Classification Labels]] — Added automatically.
+- [[SWIR-HHXRF Spectral-Elemental Validation Criteria]] — Added automatically.
+- [[Stratigraphy of the Gantour Basin and Benguerir Mine]] — Added automatically.
+- [[Spatially Constrained Cross-Validation in Chapter 2]] — Added automatically.
+- [[Spatial Uncertainty & Posterior Probability Score Mapping]] — Added automatically.
+- [[PRISMA Spatial Redundancy Filtering]] — Added automatically.
+- [[PRISMA Lithological Mapping Performance Metrics]] — Added automatically.
+- [[PRISMA Image Preprocessing & Spectral Optimization]] — Added automatically.
+- [[PRISMA Band Quality Map — Benguerir Acquisition]] — Added automatically.
+- [[PRISMA Bad Band Removal — Multi-Criterion Method]] — Added automatically.
+- [[Phosphatogenesis and Phosphate Deposit Formation]] — Added automatically.
+- [[Phosphate Mineralization Types and Lithological Components]] — Added automatically.
+- [[Muglight Replicate-Stability Gate]] — Added automatically.
+- [[Maastrichtian-Eocene Phosphatic Sequences]] — Added automatically.
+- [[Lithological Classifier Configurations & Baseline Models]] — Added automatically.
+- [[Linear Spectral Unmixing (NNLS) in Chapter 1]] — Added automatically.
+- [[Integrated Sample-Level Mineralogical-Geochemical Profiles]] — Added automatically.
+- [[HHXRF Major-Oxide Concentration Ranges]] — Added automatically.
+- [[HHXRF Instrument Parameters & QA-QC]] — Added automatically.
+- [[Geochemical Summary Statistics by Lithological Class]] — Added automatically.
+- [[Gantour Basin and Benguerir Mine Geological Setting]] — Added automatically.
+- [[Feature Selection & Validation Ablation Studies]] — Added automatically.
+- [[ECOSTRESS Spectral Library]] — Added automatically.
+- [[ECOSTRESS Library File Structure and Naming]] — Added automatically.
+- [[ECOSTRESS Application in Thesis Chapter 1]] — Added automatically.
+- [[Data Asset — Chapter 2 Supplementary Materials]] — Added automatically.
+- [[Data Asset — Chapter 1 Supplementary Tables]] — Added automatically.
+- [[Chapter 1 Cohort Spectral Similarity Metrics]] — Added automatically.
+- [[Benguerir Site-Scale Oxide & Mineral Dominance Mapping]] — Added automatically.
+- [[Atmospheric Absorption Windows in PRISMA]] — Added automatically.
+- [[ANOVA Wavelength Ranking & Selection Stability]] — Added automatically.
+- [[AMICS Automated Mineralogy]] — Added automatically.
+- [[AMICS Automated Mineralogy Workflow]] — Added automatically.
+- [[AMICS Automated Mineralogy in Phosphate Reclamation]] — Added automatically.
+- [[AMICS Spectrum Tree]] — Added automatically.
+- [[AMICS Target Mineral Quantification]] — Added automatically.
+- [[Code — Hamza Collaboration Biodiversity Plotting]] — Added automatically.
+- [[Data Asset — Benguerir Mine Species and Shapefiles]] — Added automatically.
+- [[Data Asset — PHD-1st XRD Reports]] — Added automatically.
+- [[Data Asset — UM6P AMICS MicroXRF Training Datasets]] — Added automatically.
+- [[EnMAP Satellite]] — Initial concept.
+- [[Ensemble Voting Classifier]] — Added automatically.
+- [[Handheld XRF]] — Added automatically.
+- [[Hyperspectral Imaging]] — Added automatically.
+- [[Machine Learning for Hyperspectral]] — Added automatically.
+- [[Micro-XRF Spectroscopy]] — Added automatically.
+- [[Minimum Distance Classifier]] — Added automatically.
+- [[Mineral Assemblages]] — Added automatically.
+- [[Phosphate Mine Waste]] — Added automatically.
+- [[Phosphate Mineral Validation Scheme]] — Added automatically.
+- [[Phosphate Waste Rock Piles Sampling Strategy]] — Added automatically.
+- [[PRISMA Satellite]] — Added automatically.
+- [[Raunkiaer's Life Forms]] — Added automatically.
+- [[Reclamation Monitoring]] — Added automatically.
+- [[Reclamation Progress Index]] — Added automatically.
+- [[Rietveld Refinement in XRD]] — Added automatically.
+- [[Shannon Entropy Uncertainty]] — Added automatically.
+- [[Spatially Constrained Cross-Validation]] — Added automatically.
+- [[Synthetic Minority Over-sampling Technique (SMOTE)]] — Added automatically.
+- [[Spectral Analysis]] — Added automatically.
+- [[Spectral Library Matching]] — Added automatically.
+- [[Spectral Unmixing VCA-FCLS]] — Added automatically.
+- [[VNIR-SWIR Spectroscopy]] — Added automatically.
+- [[Waste Rock Characterization]] — Added automatically.
+- [[X'Pert HighScore Plus]] — Added automatically.
+- [[X-Ray Diffraction (XRD) in Mineralogy]] — Added automatically.
+- [[XRF Training Sample — Carbonates]] — Added automatically.
+- [[XRF Training Sample — Chlorite]] — Added automatically.
+- [[XRF Training Sample — Granite]] — Added automatically.
+- [[XRF Training Sample — Particle Analysis]] — Added automatically.
+- [[XRF Training Sample — Pegmatite]] — Added automatically.
+
+---
+*Related: [[Home|Mission Control]]*
 
 
