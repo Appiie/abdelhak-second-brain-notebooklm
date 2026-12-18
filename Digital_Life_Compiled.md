@@ -1,6 +1,6 @@
 ---
 generated_by: claude-vault-optimizer
-date: 2026-08-18
+date: 2026-12-18
 tags: [knowledge, compiled, notebooklm, digital_life]
 summary: "Optimized compilation of Digital_Life notes for NotebookLM ingestion."
 ---
@@ -8,7 +8,7 @@ summary: "Optimized compilation of Digital_Life notes for NotebookLM ingestion."
 # Abdelhak EL MANSOUR — Compiled Digital_Life
 
 > **Theme Summary**: Personal identity, domain portfolio, and mindset logs.
-> **Total Files Compiled**: 18 | **Total Word Count**: ~10959 words
+> **Total Files Compiled**: 18 | **Total Word Count**: ~11323 words
 
 ## 📂 Table of Contents
 
@@ -28,7 +28,7 @@ summary: "Optimized compilation of Digital_Life notes for NotebookLM ingestion."
 - [03_Digital Life/money/instagram/Sponsorship Pipeline.md](#-file-03_digital-life-money-instagram-sponsorship-pipeline-md) (~651 words)
 - [03_Digital Life/money/domaining/Domain Outreach Pipeline.md](#-file-03_digital-life-money-domaining-domain-outreach-pipeline-md) (~155 words)
 - [03_Digital Life/money/domaining/Domain Portfolio Analysis — Top 5 to Market.md](#-file-03_digital-life-money-domaining-domain-portfolio-analysis-—-top-5-to-market-md) (~1296 words)
-- [03_Digital Life/money/domaining/Domain Portfolio.md](#-file-03_digital-life-money-domaining-domain-portfolio-md) (~928 words)
+- [03_Digital Life/money/domaining/Domain Portfolio.md](#-file-03_digital-life-money-domaining-domain-portfolio-md) (~1292 words)
 - [03_Digital Life/money/domaining/Flashcards — Domains.md](#-file-03_digital-life-money-domaining-flashcards-—-domains-md) (~575 words)
 
 
@@ -1656,6 +1656,38 @@ created: '2026-06-08'
 | sturdybarn.com | $2,999 | Held — not listed |
 | ighremnmellab.com | $100 | Personal — Amazigh/Tamazight |
 | imtghren.com | $200 | Personal — Amazigh/Tamazight |
+
+---
+
+## New Domains Added (from domains-export (1).csv, 2026-09-02)
+
+16 domains not in the original 37-domain Portfolio A list — 15 got fresh 5-buyer outreach drafts (see below), `cruckit.com` ($1,397 BIN) and `loopsdesigning.com` ($1,297 BIN) were skipped as too low-value for outreach effort.
+
+| Domain | Min Offer | BIN | Niche |
+|--------|-----------|-----|-------|
+| qwythos.com | $6,979 | **$37,174** | Premium abstract/enterprise brandable — highest-value new addition |
+| postpromotingai.com | $6,797 | $17,979 | AI social-media promotion automation |
+| megapodium.com | $4,797 | $14,979 | Generic coined brandable |
+| postpromoting.com | $4,999 | $12,978 | Social-media promotion automation (non-AI) |
+| loop2graph.com | $2,979 | $11,979 | Workflow-to-knowledge-graph tooling |
+| clawgraphs.com | $2,950 | $9,797 | Graph/data visualization (pairs with thinkingclaw(s).com) |
+| shapethebuild.com | $3,500 | $9,979 | Dev-tools / no-code build platforms |
+| triptoflorence.com | $2,500 | $8,900 | Travel/city-guide — Florence |
+| aiengmap.com | $3,900 | $7,979 | AI-engineer career roadmap |
+| subagentpro.com | $2,500 | $7,578 | AI multi-agent/sub-agent orchestration |
+| theaiskillsmap.com | $2,500 | $6,997 | AI-skills roadmap/EdTech |
+| triptoseville.com | $2,500 | $6,900 | Travel/city-guide — Seville |
+| loopreason.com | $1,800 | $6,578 | AI agentic-reasoning branding |
+| skillsmapai.com | $2,500 | $5,989 | AI-skills roadmap/EdTech |
+| amavault.com | $1,900 | $3,297 | Password/data-vault security branding |
+| ~~cruckit.com~~ | $550 | $1,397 | Skipped — too low-value |
+| ~~loopsdesigning.com~~ | $450 | $1,297 | Skipped — too low-value |
+
+**Outreach status:** All 15 verified via Sent Mail IMAP search 2026-09-02 to have **zero prior outreach** (the rest of the 37-domain original portfolio already has 2-10 buyer emails sent each historically since 2026-06-23). First pass created 67 buyer-contact drafts (5 per domain); Abdelhak asked for a tighter, higher-fit set with cleaner copy and Spaceship (not Dan.com/Escrow.com) for transfer — replaced with **45 drafts (top 3 highest-fit buyers per domain)** in Gmail 2026-09-02. Script: `01_System/scripts/replace_15domain_drafts_spaceship_2026-09-02.py`.
+
+**Standing template rule:** all domain-sale outreach going forward mentions Spaceship for transfer, not Dan.com/Escrow.com — Abdelhak only uses Spaceship.
+
+**Companies flagged for contact-form-only follow-up (no public email found, not draftable):** Loomly (postpromoting.com), n8n (subagentpro.com + loop2graph.com), Composio (subagentpro.com), Bubble (shapethebuild.com).
 
 ---
 
