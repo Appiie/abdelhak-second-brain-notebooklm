@@ -1,6 +1,6 @@
 ---
 generated_by: claude-vault-optimizer
-date: 2026-08-18
+date: 2026-12-18
 tags: [knowledge, compiled, notebooklm, thesis]
 summary: "Optimized compilation of Thesis notes for NotebookLM ingestion."
 ---
@@ -8,13 +8,13 @@ summary: "Optimized compilation of Thesis notes for NotebookLM ingestion."
 # Abdelhak EL MANSOUR — Compiled Thesis
 
 > **Theme Summary**: Thesis manuscript, defense prep, and academic research context.
-> **Total Files Compiled**: 30 | **Total Word Count**: ~23149 words
+> **Total Files Compiled**: 30 | **Total Word Count**: ~23152 words
 
 ## 📂 Table of Contents
 
 - [Home.md](#-file-home-md) (~837 words)
 - [02_Academic & Work/thesis/Pipeline_MOC.md](#-file-02_academic-&-work-thesis-pipeline_moc-md) (~232 words)
-- [02_Academic & Work/thesis/Thesis MOC.md](#-file-02_academic-&-work-thesis-thesis-moc-md) (~1554 words)
+- [02_Academic & Work/thesis/Thesis MOC.md](#-file-02_academic-&-work-thesis-thesis-moc-md) (~1557 words)
 - [02_Academic & Work/thesis/Thesis Overview.md](#-file-02_academic-&-work-thesis-thesis-overview-md) (~824 words)
 - [02_Academic & Work/thesis/Thesis Summary Infographic.md](#-file-02_academic-&-work-thesis-thesis-summary-infographic-md) (~185 words)
 - [02_Academic & Work/thesis/Thesis — Supervisor Meeting 2022-01-12.md](#-file-02_academic-&-work-thesis-thesis-—-supervisor-meeting-2022-01-12-md) (~206 words)
@@ -322,7 +322,7 @@ SCALE ────────────────────────�
 | Geological setting | [[04_Knowledge Base/wiki/concepts/Gantour Basin and Benguerir Mine Geological Setting\|Gantour Basin and Benguerir Mine Geological Setting]] — Gantour Basin geology, 3:1 stripping ratio, extraction stats |
 | 4 classes | [[04_Knowledge Base/wiki/concepts/Waste Rock Characterization]] — Phosphate rock, Siliceous, Marl, Limestone |
 | Result | BAC=0.60–0.67, AUC>0.95 (carbonates), <0.80 (phosphate/siliceous) |
-| Paper | Minerals 2026 (IF 2.2) — ACCEPTED ✅ |
+| Paper | Minerals 2026 (IF 2.2) — PUBLISHED ✅ — DOI: 10.3390/min16060619 |
 | Supplementary | [[04_Knowledge Base/wiki/concepts/Data Asset — Chapter 2 Supplementary Materials\|Data Asset — Chapter 2 Supplementary Materials]] — Supplementary Materials index and links |
 
 ---
@@ -554,7 +554,7 @@ Standalone HTML summary of the thesis methodology and key findings, built from [
 
 Covers:
 - The one-sentence research frame and study site (Benguerir Mine, OCP Group)
-- Methodology ladder across the three scales — Ch.1 field spectroscopy (ASD FieldSpec 4), Ch.2 PRISMA satellite mapping, Ch.3 EnMAP reclamation monitoring
+- Methodology ladder across the three scales — Ch.1 field spectroscopy (ASD FieldSpec 4), Ch.2 PRISMA satellite mapping, Ch.3 EnMAP [[Reclamation Monitoring]]
 - Key metrics per chapter: Ch.1 spectral match R²=0.748, Ch.2 BAC=0.60–0.67/AUC>0.95, Ch.3 BAC=0.984±0.031/AUC=1.000/RPI ρ=0.845
 - What the framework adds: multi-scale cross-validation, dual objective (mineralogy + reclamation), RPI as a validated instrument, real large-scale site
 - Defense status note: postponed, no new date (as of 2026-07-16)
